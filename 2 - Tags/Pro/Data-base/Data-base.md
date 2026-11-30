@@ -117,3 +117,4 @@ Simple rule of thumb: if your data has clear relationships and must be correct (
 [[C]]
 [[Python]]
 [[Java-Script]]
+[[Redis]]

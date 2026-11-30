@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "177dbd7308444483",
+        "id": "a0ee29993d239719",
         "type": "tabs",
         "children": [
           {
-            "id": "84909d7678229747",
+            "id": "7240435a299877d0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/4 - Docker/Pack 5 (Dockerfile and Image Building)/07 - CMD vs ENTRYPOINT.md",
-                "mode": "source",
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 13 (Flyway and Database Migrations)/03 - Versioned SQL Migrations.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "07 - CMD vs ENTRYPOINT"
-            }
-          },
-          {
-            "id": "5c930a2055a679f4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/4 - Docker/Pack 1 (Concepts)/00 - Docker  What It Is and Why It Matters.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "00 - Docker  What It Is and Why It Matters"
+              "title": "03 - Versioned SQL Migrations"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -189,9 +174,16 @@
   },
   "active": "3535a2e099904c39",
   "lastOpenFiles": [
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 13 (Flyway and Database Migrations)/02 - Flyway Architecture and Migration Lifecycle.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 13 (Flyway and Database Migrations)/01 - Why Database Schema Migrations Matter.md",
+    "2 - Tags/Pro/Data-base/Data-base.md",
+    "2 - Tags/Concepts/Flyway.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 13 (Flyway and Database Migrations)/00 - What is Flyway.md",
+    "1 - Notes/Computer & Programming /1 - Programming/4 - Docker/Pack 5 (Dockerfile and Image Building)/07 - CMD vs ENTRYPOINT.md",
+    "1 - Notes/Computer & Programming /1 - Programming/13 - C programming language/Pack 1 (C Fundamentals)/00 - What C Is and Why It Matters.md",
+    "1 - Notes/Computer & Programming /1 - Programming/4 - Docker/Pack 1 (Concepts)/00 - Docker  What It Is and Why It Matters.md",
     "1 - Notes/Computer & Programming /1 - Programming/4 - Docker/Pack 1 (Concepts)/19 - Containers vs Virtual Machines.md",
     "2 - Tags/Pro/CS/Docker.md",
-    "1 - Notes/Computer & Programming /1 - Programming/4 - Docker/Pack 5 (Dockerfile and Image Building)/07 - CMD vs ENTRYPOINT.md",
     "2 - Tags/Pro/Languages/Python.md",
     "1 - Notes/Computer & Programming /1 - Programming/17 - Python/00 - Python Fundamentals/00 - What Is Python.md",
     "1 - Notes/Computer & Programming /1 - Programming/17 - Python/03 - Black Hat Python/00 - Black Hat Python Overview.md",
@@ -208,13 +200,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/14 - Building and Publishing Python Packages.md",
     "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/13 - Continuous Integration for Python.md",
     "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/12 - Test Coverage with coverage.py.md",
-    "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/11 - Unit Tests and Integration Tests.md",
-    "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/10 - Testing with pytest.md",
-    "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/09 - Pre-commit Hooks.md",
-    "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/08 - Import Sorting with isort.md",
-    "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/07 - Formatting with Black.md",
-    "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/06 - Code Quality with Ruff.md",
-    "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices/05 - SOLID Principles in Python.md",
     "1 - Notes/Computer & Programming /1 - Programming/17 - Python/09 - Python Projects and Engineering Practices",
     "1 - Notes/Computer & Programming /1 - Programming/17 - Python/08 - Python and Spring Boot",
     "1 - Notes/Computer & Programming /1 - Programming/17 - Python/07 - Python Backend Production and Deployment",
