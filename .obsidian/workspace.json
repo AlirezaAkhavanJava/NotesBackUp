@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8dbbc1561c7a8997",
+        "id": "abfe719360e783cd",
         "type": "tabs",
         "children": [
           {
-            "id": "20651936cb0b41e4",
+            "id": "dca0965cd69d540d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/52 - spring-context.md",
-                "mode": "source",
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/04 - BeanFactory ✧.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "52 - spring-context"
+              "title": "04 - BeanFactory ✧"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 453.7847480773926
+    "width": 408.5797920227051
   },
   "right": {
     "id": "318802b81bf4bc9f",
@@ -172,10 +172,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "20651936cb0b41e4",
+  "active": "3535a2e099904c39",
   "lastOpenFiles": [
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 28 (Spring HATEOAS)/03 - Links and Link Relations.md",
+    "4 - Images/ApplicationContect.png",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/03 - Spring Container.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/03 - Spring Container ✧.md",
+    "4 - Images/0c1fa158-d965-44cd-9a98-4f9fd0cf9bc8.png",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/07 - Application Context ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/02 - Spring Container and Annotations.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00 - Spring vs Spring Boot ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/01 - What is a Bean ? ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/33 - Profiles.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/52 - spring-context.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 28 (Spring HATEOAS)/03 - Links and Link Relations.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)/10 - Testing Spring Web Services.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)/09 - SOAP Client Interceptors.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)/08 - WS-Security.md",
@@ -192,14 +202,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/08 - Flow Persistence and Execution.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/07 - Flow Scope and Variable Scopes.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/06 - Decision States.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/05 - Action States.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/04 - View States.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/03 - States and Transitions.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/02 - Flow Definitions.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/01 - Web Flow Architecture.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/00 - Spring Web Flow Overview.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 35 (Spring Shell)/09 - Packaging Spring Shell Applications.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 35 (Spring Shell)/08 - Testing Shell Commands.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/add-spring-project-notes.sh",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)",
@@ -209,7 +211,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 32 (Spring AMQP)",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 31 (Spring Batch)",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 30 (Spring REST Docs)",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 29 (Spring Modulith)",
     "4 - Images/SystemVsArch.png",
     "4 - Images/System Design.png",
     "4 - Images/Pasted image 20261124173005.png",
@@ -219,7 +220,6 @@
     "4 - Images/a0c067d5-f3e1-4a90-a5cf-2a54647dfd1c.png",
     "4 - Images/ec5ed336-b78c-48d7-8fb4-0acc374a5ac8.png",
     "4 - Images/61f02502-5aed-4d1a-b8de-22421e1661f0.png",
-    "2797e797-2e86-43fe-b16a-c05f2f052d71.png",
     "1 - Notes/Computer & Programming & Networking & CyberSecurity/G - Real World Applications/Untitled.canvas"
   ]
 }

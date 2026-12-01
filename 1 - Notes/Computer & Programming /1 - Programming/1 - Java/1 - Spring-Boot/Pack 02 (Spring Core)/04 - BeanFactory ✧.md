@@ -2,9 +2,18 @@
 
 `BeanFactory` is the root interface of Spring's **IoC (Inversion of Control) container**. Its job is simple to say: it creates your objects (called **beans**), wires them together, and hands them to you when you ask. Instead of writing `new UserService()` all over your code, you describe what you need and let Spring build it.
 
+                  BeanFactory
+                 ▲          ▲
+                 |          |
+    ListableBeanFactory   HierarchicalBeanFactory
+                 ▲          ▲
+                  \        /
+                   \      /
+                ApplicationContext
+
 You will ***almost never*** use `BeanFactory` directly in a Spring Boot app. You will use its bigger sibling, `ApplicationContext`, which builds on `BeanFactory` and adds extra features. But `BeanFactory` is the engine underneath, so understanding it explains how the whole container works.
 
----
+![[ApplicationContect.png]]
 
 ## The basic idea
 
@@ -127,13 +136,13 @@ ApplicationContext         (adds the features below)
 
 |Feature|BeanFactory|ApplicationContext|
 |---|---|---|
-|Create beans, inject dependencies, lifecycle|✅|✅|
+|Create beans, inject dependencies, lifecycle|Supported|Supported|
 |Singleton beans created|Lazily (on first `getBean`)|Eagerly at startup|
-|Annotation processing and `BeanPostProcessor`s|Register by hand|Detected and registered automatically|
-|Events (`ApplicationEvent`, `@EventListener`)|❌|✅|
-|Messages / internationalization (`MessageSource`)|❌|✅|
-|Resource loading, profiles, `Environment`|❌|✅|
-|Used directly in Spring Boot|Rarely|Always|
+|Annotation processing and `BeanPostProcessor`s|Manual registration|Automatically detected and registered|
+|Events (`ApplicationEvent`, `@EventListener`)|Not supported directly|Supported|
+|Messages / internationalization (`MessageSource`)|Not provided|Supported|
+|Resource loading, profiles, `Environment`|Basic capabilities only|Built-in support|
+|Used directly in Spring Boot|Rarely|Standard choice|
 
 **Eager startup is a real benefit.** If a bean is misconfigured, an `ApplicationContext` fails when the app starts, not later when a user hits that code.
 

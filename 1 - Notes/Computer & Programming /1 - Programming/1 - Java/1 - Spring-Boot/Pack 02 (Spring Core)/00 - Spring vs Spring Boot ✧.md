@@ -44,7 +44,7 @@ public class MyApp {
 
 **Analogy:** Spring is like an engine and chassis with many high-quality parts you can assemble yourself. Spring Boot is a preassembled car with sensible defaults—you can still customize it, but you can drive it much sooner.
 
-
+> TIP : When we say **Spring Boot is built on top of the Spring Framework**, we mean that Spring Boot uses the Spring Framework as its underlying foundation and adds functionality to simplify working with it.
 
 
 [[Java]]
