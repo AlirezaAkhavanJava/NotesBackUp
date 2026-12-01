@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/04 - BeanFactory ✧.md",
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/00 - Servlet.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04 - BeanFactory ✧"
+              "title": "00 - Servlet"
             }
           }
         ]
@@ -172,8 +172,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "3535a2e099904c39",
+  "active": "dca0965cd69d540d",
   "lastOpenFiles": [
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/00 - Spring Security Complete Guide ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/10 - OAuth 2.0/00 - OAuth 2.0.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/10 - OAuth 2.0/04 - OAuth 2.0 Authorization Code Grant.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/04 - BeanFactory ✧.md",
     "4 - Images/ApplicationContect.png",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/03 - Spring Container.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/03 - Spring Container ✧.md",
@@ -199,9 +203,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)/00 - Spring Web Services Overview.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/10 - Testing Spring Web Flow Applications.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/09 - Security in Web Flows.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/08 - Flow Persistence and Execution.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/07 - Flow Scope and Variable Scopes.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)/06 - Decision States.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/add-spring-project-notes.sh",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)",
@@ -219,7 +220,6 @@
     "4 - Images/90239bf9-a126-41fe-9e89-101766461f63.png",
     "4 - Images/a0c067d5-f3e1-4a90-a5cf-2a54647dfd1c.png",
     "4 - Images/ec5ed336-b78c-48d7-8fb4-0acc374a5ac8.png",
-    "4 - Images/61f02502-5aed-4d1a-b8de-22421e1661f0.png",
     "1 - Notes/Computer & Programming & Networking & CyberSecurity/G - Real World Applications/Untitled.canvas"
   ]
 }

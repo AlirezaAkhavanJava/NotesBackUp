@@ -1,7 +1,5 @@
 
 
-# Servlet in Java and Spring Boot
-
 A **Servlet** is a Java class that receives an HTTP request and produces an HTTP response. It is defined by the **Jakarta Servlet specification**, which is a set of interfaces and rules. The core interface is `jakarta.servlet.Servlet`, with three lifecycle methods: `init()`, `service()`, and `destroy()`. In practice you almost always extend `HttpServlet`, which splits `service()` into methods named after HTTP verbs, such as `doGet()` and `doPost()`.
 
 
