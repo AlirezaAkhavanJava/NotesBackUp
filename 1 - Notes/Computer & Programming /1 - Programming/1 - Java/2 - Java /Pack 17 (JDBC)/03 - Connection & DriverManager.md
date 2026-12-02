@@ -227,4 +227,4 @@ Final understanding: `DriverManager` helps your application obtain a database co
 
 
 
-[[Java]]
+[[Hibernate & JDBC]]

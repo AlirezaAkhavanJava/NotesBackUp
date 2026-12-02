@@ -276,5 +276,4 @@ Spring manages opening and closing connections for you. If you use JPA or Hibern
 
 
 
-
-[[Java]]
+[[Hibernate & JDBC]]

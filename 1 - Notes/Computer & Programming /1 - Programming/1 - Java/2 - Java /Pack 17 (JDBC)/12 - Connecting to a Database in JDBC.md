@@ -48,4 +48,4 @@ That's really the entire point of JDBC as an API: it is a factory-driven abstrac
 
 
 
-[[Java]]
+[[Hibernate & JDBC]]

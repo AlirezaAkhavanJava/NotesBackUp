@@ -264,5 +264,4 @@ Here is the short list, ranked by how often you'll meet them:
 
 
 
-
-[[Java]]
+[[Hibernate & JDBC]]

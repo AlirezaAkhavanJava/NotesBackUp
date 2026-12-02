@@ -287,5 +287,4 @@ As a simple habit: if there's any value at all, reach for `PreparedStatement`.
 
 
 
-
-[[Java]]
+[[Hibernate & JDBC]]

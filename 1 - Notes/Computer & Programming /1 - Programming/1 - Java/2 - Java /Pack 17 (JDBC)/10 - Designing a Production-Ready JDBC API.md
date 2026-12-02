@@ -105,4 +105,4 @@ Notice `debit` and `credit` take the _same_ `Connection` as a parameter instead 
 That separation is what makes the DAO swappable (you could put `JdbcTemplate` or MyBatis behind the same interface later without touching the service layer) and testable (mock the interface, never the JDBC internals).
 
 
-[[Java]]
+[[Hibernate & JDBC]]

@@ -120,4 +120,4 @@ Depending on its configuration, HikariCP can use `DriverManager` internally to o
 **Remember:** `DriverManager` doesn't talk to PostgreSQL by implementing its protocol. It finds the JDBC driver that knows how to do that and asks it to establish the connection.
 
 
-[[Java]]
+[[Hibernate & JDBC]]

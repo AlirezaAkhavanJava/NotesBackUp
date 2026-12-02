@@ -122,4 +122,4 @@ Configuration → SessionFactory → Session → Transaction → save(object) �
 
 ---
 
-##### Tags : [[1 - ORM]]
+##### Tags : [[00 - What Is ORM and What Is Hibernate?]]

@@ -143,5 +143,4 @@ public class Main {
 
 Notice `HikariDataSource` itself is also wrapped in `try-with-resources` here — it implements `Closeable`, so for a short-lived program this is a cleaner way to guarantee shutdown than a manual shutdown hook. For a long-running server-style app, the shutdown hook from step 5 is the right tool instead, since you don't want the pool closing the moment one method returns.
 
-
-[[Java]]
+[[Hibernate & JDBC]]

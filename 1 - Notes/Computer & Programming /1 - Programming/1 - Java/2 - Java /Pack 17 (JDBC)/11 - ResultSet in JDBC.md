@@ -99,5 +99,4 @@ Nesting the `ResultSet` in its own try-with-resources inside the outer one is th
 
 If you ever need to inspect a `ResultSet`'s _shape_ without knowing the query in advance — column count, column names, SQL types — call `rs.getMetaData()`, which returns a `ResultSetMetaData` object with methods like `getColumnCount()`, `getColumnName(int)`, and `getColumnTypeName(int)`. This is how generic tools (database browsers, dynamic report generators) can print any query's results without hardcoding column names — not something you'll reach for in typical application code where you already know your schema.
 
-
-[[Java]]
+[[Hibernate & JDBC]]

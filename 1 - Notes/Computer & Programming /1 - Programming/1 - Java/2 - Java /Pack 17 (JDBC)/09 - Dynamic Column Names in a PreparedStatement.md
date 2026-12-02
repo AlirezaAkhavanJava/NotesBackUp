@@ -147,5 +147,4 @@ Use `checkColumn(userInput)` when building the SQL. The idea is the same: the te
 
 When a column name has uppercase letters, spaces, or is a reserved word, you quote it with **double quotes**: `"Name"`. In PostgreSQL, unquoted names are folded to lowercase, so `NAME` and `name` are the same column, but `"NAME"` is a different one. Single quotes are always for string values. If you put a quote-wrapped name in the enum (`"\"Name\""`), that's still safe, because it's your fixed text.
 
-
-[[Java]]
+[[Hibernate & JDBC]]

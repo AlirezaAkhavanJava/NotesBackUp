@@ -176,5 +176,4 @@ Two other relatives: **`CallableStatement`** is for calling stored procedures, a
 
 
 
-
-[[Java]]
+[[Hibernate & JDBC]]

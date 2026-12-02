@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "cc2f8e710f640e01",
+        "id": "4d2d9671a4ad6a7a",
         "type": "tabs",
         "children": [
           {
-            "id": "338d8b5c0ccb173d",
+            "id": "b0a5dcbf60d0609b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/01 - What is a Thread ? ⋅.md",
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/01 - The Hibernate Configuration Class.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01 - What is a Thread ? ⋅"
+              "title": "01 - The Hibernate Configuration Class"
             }
           }
         ]
@@ -172,39 +172,41 @@
       "bases:Create new base": false
     }
   },
-  "active": "3535a2e099904c39",
+  "active": "b0a5dcbf60d0609b",
   "lastOpenFiles": [
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/00 - What Is ORM and What Is Hibernate?.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/2 - Hibernate.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/27 - ResultSetMetaData and DatabaseMetaData.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/26 - ResultSet Types and Concurrency Modes.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/25 - Generated Keys with JDBC.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/24 - Batch Updates with PreparedStatement.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/23 - Savepoints and Nested Transaction Workflows.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/22 - Transaction Isolation in JDBC.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/08 - JDBC PreparedStatement.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/21 - JDBC Transactions and Commit Rollback.md",
+    "18 - JDBC 🍩.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/14 - Connection Pooling in Plain Java (No Spring).md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/12 - Connecting to a Database in JDBC.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/41 - JDBC vs Spring JdbcTemplate vs Spring Data JPA.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/40 - JDBC Integration Testing with PostgreSQL.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/39 - JDBC Security and SQL Injection Prevention.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/38 - JDBC Performance and Query Optimization.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/37 - PostgreSQL JDBC Transactions.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/36 - PostgreSQL JDBC Prepared Statements.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/35 - PostgreSQL JDBC Driver Configuration.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/34 - Database Connection Pool Exhaustion.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/33 - HikariCP Leak Detection.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/32 - HikariCP Internals and Configuration.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/31 - Connection Pool Sizing and Configuration.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/30 - JDBC Resource Management and try-with-resources.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/29 - JDBC SQL Exceptions and SQLState.md",
+    "4 - Images/93ec9a31-3275-4c44-8977-4c118fc5b37c.png",
     "4 - Images/areasThread.png",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/00 - What is a Process? ⋅.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/01 - What is a Thread ? ⋅.md",
     "4 - Images/ThreadQueue.png",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/21 - Designing pattern that must be followed.md",
     "4 - Images/flow.png",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/00 - Spring Security Complete Guide ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/18 - OWASP Top 10 and Spring Security.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/09 - JWT Authentication/35 - JWT Security Best Practices.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/04 - BeanDefinition.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/02 - Spring Container.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/07 - Application Context ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/05 - BeanFactoryPostProcessor ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/03 - BeanFactory ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/02 - Spring Container and Annotations.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/00 - Servlet.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/10 - OAuth 2.0/00 - OAuth 2.0.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/10 - OAuth 2.0/04 - OAuth 2.0 Authorization Code Grant.md",
     "4 - Images/ApplicationContect.png",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/03 - Spring Container ✧.md",
     "4 - Images/0c1fa158-d965-44cd-9a98-4f9fd0cf9bc8.png",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00 - Spring vs Spring Boot ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/01 - What is a Bean ? ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/33 - Profiles.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/52 - spring-context.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 28 (Spring HATEOAS)/03 - Links and Link Relations.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)/10 - Testing Spring Web Services.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)/09 - SOAP Client Interceptors.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)/08 - WS-Security.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)/07 - SOAP Fault Handling.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/add-spring-project-notes.sh",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 37 (Spring Web Services)",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 36 (Spring Web Flow)",
@@ -218,8 +220,6 @@
     "4 - Images/System Design.png",
     "4 - Images/Pasted image 20261124173005.png",
     "4 - Images/13a2e454-c5b1-42f4-be5e-2b6cfa070ca3.png",
-    "4 - Images/64167033-0f0d-441f-bcda-ccf61b5c87c6.png",
-    "4 - Images/90239bf9-a126-41fe-9e89-101766461f63.png",
     "1 - Notes/Computer & Programming & Networking & CyberSecurity/G - Real World Applications/Untitled.canvas"
   ]
 }

@@ -714,5 +714,4 @@ The key distinction is that **JDBC defines the standard configuration interfaces
 
 
 
-[[SQlite]]
-[[Java]]
+[[Hibernate & JDBC]]

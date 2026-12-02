@@ -172,4 +172,4 @@ try (Connection conn = dataSource.getConnection();
 The nesting in that `try-with-resources` is deliberate and matches the dependency order: `conn` must stay open for `stmt` to exist, and `stmt` must stay open for `rs` to exist. Java closes them in reverse order automatically — `rs` first, then `stmt`, then `conn` — which is exactly the order they need to be torn down in.
 
 
-[[Java]]
+[[Hibernate & JDBC]]

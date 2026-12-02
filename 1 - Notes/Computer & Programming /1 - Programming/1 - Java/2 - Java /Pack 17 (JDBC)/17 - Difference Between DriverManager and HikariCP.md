@@ -77,5 +77,4 @@ This is exactly why the JDBC code you write looks identical either way — `try 
 So the pool isn't "just creating a connection" in the sense you'd expect from the name — it's front-loading the expensive part exactly once, then handing out and reclaiming the same already-paid-for connections, intercepting `close()` so that your code never has to know it's not actually destroying anything.
 
 
-
-[[Java]]
+[[Hibernate & JDBC]]

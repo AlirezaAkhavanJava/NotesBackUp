@@ -54,7 +54,7 @@ In summary, the back-end is the backbone of an application, ensuring data manage
 [[Junit6]]
 [[1 - Stream api]]
 [[00 - What is Git ? ✧]]
-[[1 - ORM]]
+[[00 - What Is ORM and What Is Hibernate?]]
 [[18 - JDBC 🍩]]
 [[00 - What is SQL ?]]
 [[1 - HTTP]]

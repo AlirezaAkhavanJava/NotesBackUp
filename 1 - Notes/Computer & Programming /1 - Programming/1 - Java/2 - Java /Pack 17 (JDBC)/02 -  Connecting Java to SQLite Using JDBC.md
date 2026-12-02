@@ -614,6 +614,4 @@ Once you understand this process, you can build applications using JDBC directly
 
 
 
-
-[[Java]]
-[[SQlite]]
+[[Hibernate & JDBC]]

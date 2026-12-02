@@ -72,5 +72,4 @@ Hikari exposes metrics (through Micrometer, if you're using Spring Boot Actuator
 
 If `pending` is consistently above zero under normal load, that's your signal the pool is undersized relative to demand.
 
-
-[[Java]]
+[[Hibernate & JDBC]]

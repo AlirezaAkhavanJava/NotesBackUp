@@ -93,5 +93,4 @@ Runtime.getRuntime().addShutdownHook(new Thread(() -> {
 
 That's the full lifecycle in plain Java: dependency → build the pool once as a singleton → borrow/return connections through ordinary JDBC `try-with-resources` → close the pool explicitly on shutdown. Everything about _why_ pool size matters relative to how many threads are hitting the database at once — which you already have from the Tomcat/Hikari sizing discussion — applies exactly the same here; the only difference is that in plain Java, you're also the one deciding how many threads are making those concurrent calls in the first place, since there's no servlet container assigning that for you.
 
-
-[[Java]]
+[[Hibernate & JDBC]]

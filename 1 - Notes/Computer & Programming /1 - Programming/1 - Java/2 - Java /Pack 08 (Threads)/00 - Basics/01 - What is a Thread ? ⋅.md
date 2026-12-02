@@ -14,7 +14,7 @@ When the **OS pauses a thread mid-method and resumes it later**, the thread must
 
 A **context switch** is the OS saving these three for one thread and loading them for another.
 
-The stack is the part you control directly. Each method call pushes a frame, and[^1] returning pops it. Local variables live in that frame, so another thread can't see them:
+The stack is the part you control directly. Each method call pushes a frame, and returning pops it[^1]. Local variables live in that frame, so another thread can't see them:
 
 ```java
 void work(List<String> shared) {
@@ -84,15 +84,7 @@ Thread.ofPlatform().name("worker-1").start(() ->
 
 **Virtual threads** are managed by the JVM. Their stacks live on the heap, grow as needed, and cost very little. The JVM runs them on a small set of platform threads called **carriers**, usually one per core:
 
-```text
-Virtual threads:   v1   v2   v3   v4  ...  v100000
-                    \   |    |   /
-                 mounted on carriers, one at a time
-                    /             \
-Carriers:     [ carrier-1 ]   [ carrier-2 ]   (≈ one per core)
-                    |               |
-OS threads:      OS thread       OS thread
-```
+![[93ec9a31-3275-4c44-8977-4c118fc5b37c.png]]
 
 A virtual thread runs while **mounted** on a carrier. When it reaches a blocking operation such as `Thread.sleep`, a socket read, or waiting on a `java.util.concurrent` lock, the JVM saves its stack to the heap and **unmounts** it. The carrier then picks up another virtual thread. When the wait ends, the thread is mounted again, possibly on a different carrier. You write ordinary blocking code, and the JVM keeps it from tying up an OS thread while it waits.
 
@@ -131,5 +123,11 @@ Some rules for virtual threads:
 - **Shared-memory rules still apply.** Virtual threads share the heap like any other thread, so they need the same synchronization.
 
 [[Threads]]
+
+
+
+[Data Registers and the Program Counter](https://www.youtube.com/watch?v=th8FnKQNIYE)
+
+
 
 [^1]: In Java, `return;` in a `void` method terminates the current method execution without returning any value to the caller. When the JVM executes this instruction, it completes the current method invocation, removes its stack frame from the thread's JVM stack, and resumes execution in the calling method. If you don't explicitly write `return;`, the Java compiler automatically generates the corresponding JVM `return` instruction at the end of the method. Unlike methods that return values (such as `int` or `String`), a `void` method returns no data; it simply signals that its execution has finished.
