@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/01 - The Hibernate Configuration Class.md",
-                "mode": "preview",
+                "file": "1 - Notes/Life-Language-Mindset/00 - Mindset/00 - The Seven Principles of Self-Mastery..md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01 - The Hibernate Configuration Class"
+              "title": "00 - The Seven Principles of Self-Mastery."
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 413.0122261047363
+    "width": 413.0122261047363,
+    "collapsed": true
   },
   "right": {
     "id": "318802b81bf4bc9f",
@@ -174,7 +175,15 @@
   },
   "active": "b0a5dcbf60d0609b",
   "lastOpenFiles": [
+    "1 - Notes/Life-Language-Mindset/images/TheHellILive1.png",
+    "1 - Notes/Life-Language-Mindset/00 - Mindset",
+    "1 - Notes/Life-Language-Mindset/images",
+    "1 - Notes/Life-Language-Mindset",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/5 - Loggers/Log4J2/13 - Logging Facade vs Logging Implementation.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/5 - Loggers/Log4J2/11 - System.out and System.err.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/5 - Loggers/Log4J2/00 - Complete Mastery Roadmap.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/00 - What Is ORM and What Is Hibernate?.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/01 - The Hibernate Configuration Class.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/2 - Hibernate.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/27 - ResultSetMetaData and DatabaseMetaData.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/26 - ResultSet Types and Concurrency Modes.md",
@@ -195,11 +204,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/36 - PostgreSQL JDBC Prepared Statements.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/35 - PostgreSQL JDBC Driver Configuration.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/34 - Database Connection Pool Exhaustion.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/33 - HikariCP Leak Detection.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/32 - HikariCP Internals and Configuration.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/31 - Connection Pool Sizing and Configuration.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/30 - JDBC Resource Management and try-with-resources.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/29 - JDBC SQL Exceptions and SQLState.md",
     "4 - Images/93ec9a31-3275-4c44-8977-4c118fc5b37c.png",
     "4 - Images/areasThread.png",
     "4 - Images/ThreadQueue.png",
@@ -213,9 +217,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 35 (Spring Shell)",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 34 (Spring LDAP)",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 33 (Spring for Apache Kafka)",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 32 (Spring AMQP)",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 31 (Spring Batch)",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 30 (Spring REST Docs)",
     "4 - Images/SystemVsArch.png",
     "4 - Images/System Design.png",
     "4 - Images/Pasted image 20261124173005.png",
