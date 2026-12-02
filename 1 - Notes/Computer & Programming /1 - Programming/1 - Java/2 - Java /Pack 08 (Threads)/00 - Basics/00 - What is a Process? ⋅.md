@@ -48,6 +48,40 @@ In a thread dump, Java's `BLOCKED` state specifically means a thread is waiting 
 - **The database pool is often the real limit:** HikariCP defaults to 10 connections. Raising Tomcat's thread count alone won't help if requests are still waiting for connections.
 - **Virtual threads** help with waiting. They are cheap, JVM-managed threads, so the JVM can park a waiting one and reuse the OS thread. Enable them with `spring.threads.virtual.enabled=true` (Spring Boot 3.2+). They don't help CPU-heavy work or enlarge your connection pool.
 
+![[ThreadQueue.png]]
+
+## Demon threads
+A **Daemon Thread** is a background thread that provides supporting services to other threads. Unlike regular (non-daemon) threads, daemon threads do not prevent the JVM from terminating. When all non-daemon threads finish, the JVM can shut down, even if daemon threads are still running. Common examples include background monitoring, housekeeping, and maintenance tasks. You must mark a thread as daemon **before starting it** using `setDaemon(true)`.
+
+### **Example: Creating, starting, and stopping a daemon thread**
+
+```java
+public class Main {
+    public static void main(String[] args) throws InterruptedException {
+        Thread daemon = new Thread(() -> {
+            while (!Thread.currentThread().isInterrupted()) {
+                System.out.println("Background task running...");
+                try {
+                    Thread.sleep(1000);
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                }
+            }
+            System.out.println("Daemon stopped.");
+        });
+        daemon.setDaemon(true); // Mark as daemon
+        daemon.start();         // Start the thread
+        Thread.sleep(3000);     // Let it run for 3 seconds
+        daemon.interrupt();     // Request termination
+    }
+}
+```
+
+**Why do we need daemon threads?**
+
+Daemon threads are useful for background operations that support the application's primary work but should not keep the application alive by themselves. For example, a monitoring thread can periodically collect statistics, or a maintenance thread can perform background housekeeping. Once the application's non-daemon threads finish, the JVM is free to terminate without waiting for daemon threads. Remember that daemon threads are not guaranteed to finish gracefully: the JVM may terminate them abruptly, so avoid using them for critical operations such as saving important data or completing database transactions.
+
+
 ## When a process exits
 
 The JVM exits when all non-daemon threads finish or when `System.exit()` is called. Returning from `main()` alone doesn't stop it, which is why a Spring Boot app keeps running: Tomcat's threads are still alive.

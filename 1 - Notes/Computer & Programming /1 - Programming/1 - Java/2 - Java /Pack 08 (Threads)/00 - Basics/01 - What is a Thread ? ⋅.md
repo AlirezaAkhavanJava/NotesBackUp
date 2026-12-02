@@ -10,6 +10,8 @@ When the **OS pauses a thread mid-method and resumes it later**, the thread must
 - **CPU registers:** the values the CPU was working with.
 - **Stack:** the chain of method calls, with each call's parameters and local variables.
 
+![[areasThread.png]]
+
 A **context switch** is the OS saving these three for one thread and loading them for another.
 
 The stack is the part you control directly. Each method call pushes a frame, and[^1] returning pops it. Local variables live in that frame, so another thread can't see them:
