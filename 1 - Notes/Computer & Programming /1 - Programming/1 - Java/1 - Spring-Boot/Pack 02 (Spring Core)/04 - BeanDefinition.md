@@ -6,7 +6,7 @@ A `BeanDefinition` is Spring's **recipe card for a bean**. It is a small object 
 
 Spring does its work in two separate stages, and `BeanDefinition` is the link between them. First, Spring reads your configuration (`@Component`, `@Bean`, XML) and turns each item into a `BeanDefinition`. Later, Spring reads those definitions and creates the real objects. Because the plan exists _before_ the object, Spring can inspect it, change it, and decide when to build the bean. This is how lazy beans, scopes, `@Primary`, and `@DependsOn` all work.
 
----
+
 
 ## 1. Definition vs. instance
 
@@ -21,7 +21,7 @@ This is the idea to hold on to. Think of a cake recipe and a cake.
 
 A `prototype` bean shows this clearly: there is **one** definition, but a new instance every time you ask for it.
 
----
+
 
 ## 2. What is inside a BeanDefinition
 
@@ -44,7 +44,7 @@ A definition stores these things:
 
 Here is the important point: **every annotation you use is just a way of filling in these fields.** `@Lazy` sets `lazyInit = true`. `@Scope("prototype")` sets the scope field. Nothing magic happens until Spring reads the definition.
 
----
+
 
 ## 3. Where definitions come from
 
@@ -68,7 +68,7 @@ You rarely care about the exact class. The `BeanDefinition` interface is what yo
 - **`RootBeanDefinition`** is the _merged, final_ view Spring uses internally at creation time. It combines a definition with its parent's settings.
 - **`ChildBeanDefinition`** is an older class for inheriting from a parent. `GenericBeanDefinition` replaced it.
 
----
+
 
 ## 4. The startup flow
 
@@ -82,7 +82,7 @@ Here is where `BeanDefinition` sits in the journey. This links straight to the l
 
 The key rule: **`BeanFactoryPostProcessor` works on definitions. `BeanPostProcessor` works on instances.** Step 3 happens before step 4, which is why you can still change a definition at that point.
 
----
+
 
 ## 5. Seeing a definition for real
 
@@ -118,7 +118,7 @@ Note that `getScope()` returns an **empty string** when you did not set one. Spr
 
 To list every bean name, use `ctx.getBeanDefinitionNames()`. It is a fun way to see everything Spring Boot auto-configures for you.
 
----
+
 
 ## 6. Creating a definition in code
 
@@ -167,7 +167,7 @@ Walk through it:
 
 Spring 5 and later also has a shortcut: `ctx.registerBean(GreetingService.class, () -> new GreetingService("Hello"))`, which builds a definition with a supplier for you.
 
----
+
 
 ## 7. Changing a definition before beans exist
 
@@ -195,7 +195,7 @@ One warning: a `BeanFactoryPostProcessor` runs very early, so avoid injecting ot
 
 To _add_ new definitions rather than edit existing ones, use the sub-interface `BeanDefinitionRegistryPostProcessor`. It gives you the registry itself, so you can call `registerBeanDefinition(...)` and create beans from nothing. Many libraries, such as Spring Data repositories, use this exact approach to create beans for your interfaces.
 
----
+
 
 ## 8. Who uses BeanDefinition in real life
 
@@ -212,7 +212,7 @@ You will not edit definitions in everyday app code, but these features all depen
 
 The Boot auto-configuration row is worth thinking about. When Boot says "no DataSource bean configured, so I will create one", it is checking the registry of definitions and deciding whether to add one.
 
----
+
 
 ## 9. Common mistakes
 
@@ -222,7 +222,7 @@ The Boot auto-configuration row is worth thinking about. When Boot says "no Data
 4. **Expecting `getScope()` to say "singleton".** It is empty unless you set it.
 5. **Injecting beans into a post-processor.** It forces early creation and often causes confusing warnings.
 
----
+
 
 ## 10. Related concept: BeanDefinitionRegistry
 
@@ -230,7 +230,7 @@ A **`BeanDefinitionRegistry`** is the storage that holds all definitions, keyed 
 
 For comparison with CDI, which you just learned: CDI keeps similar metadata in its `Bean<T>` and `BeanAttributes` objects, and a CDI extension can observe and change that metadata during discovery. The idea is the same: describe the bean first, build it later.
 
----
+
 
 ## Summary
 
