@@ -31,7 +31,7 @@ UserService service = beanFactory.getBean(UserService.class);
 
 Spring creates it, injects whatever it needs, and gives it to you.
 
----
+
 
 ## What a BeanFactory does
 
@@ -95,21 +95,25 @@ Two exceptions to know:
 - `NoSuchBeanDefinitionException`: no bean matches.
 - `NoUniqueBeanDefinitionException`: more than one bean matches, so Spring can't choose. `@Primary` or `@Qualifier` fixes this.
 
----
+
 
 ## A real, plain BeanFactory
 
 Here is what a "pure" `BeanFactory` looks like, with no `ApplicationContext` involved:
 
 ```java
+// 1. Create a BeanFactory
 DefaultListableBeanFactory factory = new DefaultListableBeanFactory();
 
+// 2. Create metadata describing UserService
 BeanDefinition definition = BeanDefinitionBuilder
         .genericBeanDefinition(UserService.class)
         .getBeanDefinition();
 
+// 3. Register that metadata with the factory
 factory.registerBeanDefinition("userService", definition);
 
+// 4. Retrieve the actual bean
 UserService service = factory.getBean(UserService.class);
 ```
 
@@ -122,7 +126,15 @@ Line by line:
 
 Notice how manual that was. A plain `BeanFactory` does **not** process annotations like `@Autowired`, `@PostConstruct`, or `@Transactional` on its own. You would have to register the post-processors that handle them yourself.
 
----
+#### The same code with spring-boot
+
+```java 
+@Service
+public class UserService {
+}
+```
+
+
 
 ## BeanFactory vs ApplicationContext
 
@@ -146,7 +158,7 @@ ApplicationContext         (adds the features below)
 
 **Eager startup is a real benefit.** If a bean is misconfigured, an `ApplicationContext` fails when the app starts, not later when a user hits that code.
 
----
+
 
 ## Why does BeanFactory still exist?
 
@@ -173,7 +185,7 @@ public class BeanFinder {
 }
 ```
 
----
+
 
 ## What Spring Boot does at startup
 
@@ -191,13 +203,13 @@ SpringApplication.run()
 
 Spring Boot is **not** a type of `BeanFactory`. It is a launcher that creates and configures an `ApplicationContext` for you.
 
----
+
 
 ## A related concept: FactoryBean
 
 The names are easy to mix up. A **`BeanFactory`** is the container itself. A **`FactoryBean<T>`** is a special bean that _produces another object_ when you ask for it (for example, to build something with complicated setup code). `BeanFactory` = "the container", `FactoryBean` = "a bean that makes beans".
 
----
+
 
 ## Mental model
 
@@ -206,16 +218,5 @@ The names are easy to mix up. A **`BeanFactory`** is the container itself. A **`
 - **ApplicationContext:** a `BeanFactory` plus events, messages, profiles, automatic annotation support, and eager startup.
 - **Spring Boot:** creates and configures the `ApplicationContext` for you. You mostly work with it indirectly through `@Component`, `@Service`, `@Autowired`, and constructor injection.
 
----
-
-## What I fixed in your note
-
-1. **The example created a `BeanFactory` from `AnnotationConfigApplicationContext`.** That works, but it is really an `ApplicationContext` in disguise, which hides the difference you are trying to teach. I added a true `DefaultListableBeanFactory` example.
-2. **The hierarchy "ApplicationContext → Spring Boot Application" was wrong.** Spring Boot isn't a subclass of anything here. It creates an `ApplicationContext`.
-3. **"Create ApplicationContext → Create BeanFactory" in the startup flow:** the `BeanFactory` is created inside the `ApplicationContext`, not as a separate later step.
-4. **The comparison table was vague** ("AOP: Limited vs Better"). The real differences are automatic post-processor registration, eager singleton creation, events, messages, and resources.
-5. **Removed "Security integration" and "Validation" as `ApplicationContext` features.** They come from other Spring modules, not from the context itself.
-6. **Removed the meaningless diagram** ("Database object → BeanFactory") and the repeated "Bean creation" explanation that appeared in both the intro and the responsibilities.
-7. **Added:** by-name lookup needing a cast, the two common lookup exceptions, the prototype destroy note, and a short `FactoryBean` summary.
 
 [[Spring Framework]]

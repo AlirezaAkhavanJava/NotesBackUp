@@ -1,6 +1,8 @@
 The `org.springframework.context.ApplicationContext` interface represents the Spring IoC container and is responsible for instantiating, configuring, and assembling the beans. 
 
-The container gets its instructions on the components to instantiate, configure, and assemble **by reading configuration metadata**. The configuration metadata can be represented as annotated component classes, configuration classes with factory methods, or external XML files or Groovy scripts. With either format, you may compose your application and the rich interdependencies between those components.
+The container gets its instructions on the components to instantiate, configure, and assemble **by reading configuration metadata**. 
+
+Spring can define configuration metadata in three ways: using annotations on component classes, using `@Configuration` classes with factory methods (such as `@Bean`), or using external XML files or Groovy scripts. These approaches tell Spring which objects (beans) to create, how to create them, and how they depend on each other. This allows Spring to build and manage the different components of your application and connect them together.
 
 > The container knows which components to create, configure, and connect by reading configuration metadata.
 
@@ -11,12 +13,12 @@ Spring Boot provides specialized implementations for web applications and automa
 
 ### **Common implementations**
 
-|Framework|Implementation|Usage|
-|---|---|---|
-|Spring|`AnnotationConfigApplicationContext`|Standalone applications|
-|Spring|`ClassPathXmlApplicationContext`|XML-based configuration|
-|Spring Boot|`AnnotationConfigServletWebServerApplicationContext`|Servlet-based web applications|
-|Spring Boot|`AnnotationConfigReactiveWebServerApplicationContext`|Reactive web applications|
+| Framework   | Implementation                                        | Usage                          |
+| ----------- | ----------------------------------------------------- | ------------------------------ |
+| Spring      | `AnnotationConfigApplicationContext`                  | Standalone applications        |
+| Spring      | `ClassPathXmlApplicationContext`                      | XML-based configuration        |
+| Spring Boot | `AnnotationConfigServletWebServerApplicationContext`  | Servlet-based web applications |
+| Spring Boot | `AnnotationConfigReactiveWebServerApplicationContext` | Reactive web applications      |
 
 **In practice:** Most Spring Boot developers don't create an `ApplicationContext` manually. Spring Boot creates and configures it through `SpringApplication.run()`.
 
@@ -116,7 +118,7 @@ The following diagram shows a high-level view of how Spring works. Your applicat
 >  **A Spring IoC container uses bean metadata, represented by** `BeanDefinition`**, to understand how to create, configure, and manage bean instances.**
 ## Configuration Metadata
 
-As the preceding diagram shows, the Spring IoC container consumes a form of configuration metadata. This configuration metadata represents how you, as an application developer, tell the Spring container to instantiate, configure, and assemble the components in your application.
+As the preceding diagram shows, the Spring IoC container consumes a form of configuration metadata. This configuration metadata represents how you, as an application developer, **tell the Spring container to instantiate, configure, and assemble the components** in your application.
 
 Configuration metadata is the set of instructions that tells Spring how to create and manage beans. It describes which classes should become beans, what dependencies they need, and how those dependencies should be connected. This metadata can be provided through **annotations** (such as `@Component` and `@Configuration`), **Java-based configuration** (using `@Bean` methods), or **XML configuration**. Spring reads this metadata and uses it to build and manage the application context.
 
@@ -126,7 +128,9 @@ These bean definitions correspond to the actual objects that make up your applic
 
 ## BeanFactory and ApplicationContext
 
-The `BeanFactory` is the core interface of Spring's IoC container, responsible for creating, configuring, and managing beans. It uses configuration metadata to understand which beans to create, what dependencies they need, and how to connect them. The `ApplicationContext` extends the `BeanFactory` interface, providing all its bean-management capabilities along with additional features such as event publishing, internationalization, and integration with other Spring functionalities. In practice, developers usually work with `ApplicationContext` rather than `BeanFactory` directly.
+The `BeanFactory` is the core interface of Spring's IoC container, responsible for creating, configuring, and managing beans. It uses configuration metadata to understand which beans to create, what dependencies they need, and how to connect them. 
+
+The `ApplicationContext` extends the `BeanFactory` interface, providing all its bean-management capabilities along with additional features such as event publishing, internationalization, and integration with other Spring functionalities. In practice, developers usually work with `ApplicationContext` rather than `BeanFactory` directly.
 
 
 The Spring Container is the core component of the Spring Framework responsible for creating, configuring, managing, and maintaining the objects (called Beans) used by your application. Instead of manually creating objects with `new`, you tell Spring which objects your application needs, and the container takes responsibility for their creation and management. It also handles Dependency Injection (DI), meaning it provides each object with the other objects it depends on.
@@ -145,33 +149,6 @@ Think of your Spring application as a big workshop full of tools (objects) that 
 That "someone" is the **ApplicationContext**. It's Spring's container — the thing that creates your objects, wires their dependencies together, manages their lifecycle, and hands them out on request. You almost never build objects with `new SomeService()` in a Spring app; instead you let the context do it, and you just ask for what you need.
 
 This is the practical face of **Inversion of Control (IoC)**: instead of your code controlling object creation, you hand that control over to the container — hence "inversion."
-
-## Formal picture
-
-`ApplicationContext` is an interface (in `org.springframework.context`). At startup, Spring:
-
-1. Scans for **bean definitions** — recipes describing what objects to create and how (via `@Component`, `@Service`, `@Repository`, `@Configuration` + `@Bean` methods, or XML in older apps)
-2. Instantiates those beans
-3. Performs **dependency injection** — if Bean A needs Bean B, the context passes B into A (constructor, setter, or field injection)
-4. Manages their **scope and lifecycle** (singleton by default — one shared instance per context)
-5. Keeps the whole graph of beans in memory, ready to serve
-
-```java
-ApplicationContext context = SpringApplication.run(MyApp.class, args);
-UserService service = context.getBean(UserService.class);
-```
-
-In a Spring Boot app, you rarely touch `ApplicationContext` directly like this — `SpringApplication.run()` creates it for you behind the scenes, and you get beans injected automatically via `@Autowired` or constructor injection instead of pulling them out manually.
-
-`ApplicationContext` extends a simpler interface, **`BeanFactory`**, which is the most basic container (lazy, bare-bones bean lookup). `ApplicationContext` builds on top of it and adds:
-
-- Automatic bean creation at startup (not lazy by default)
-- Internationalization (message sources)
-- Event publishing (`ApplicationEvent` / `@EventListener`)
-- Easy access to environment properties
-- AOP integration support
-
-So: `BeanFactory` = the engine. `ApplicationContext` = the engine plus everything a real application needs around it. In practice you always use `ApplicationContext` (or its Boot-specific subtype, `ConfigurableApplicationContext`).
 
 ## Nuances and gotchas
 

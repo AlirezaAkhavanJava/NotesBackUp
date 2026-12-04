@@ -5,7 +5,7 @@ A `BeanFactoryPostProcessor` (BFPP) is a Spring hook that runs after Spring has 
 
 The key idea is that a BFPP works on the **blueprint**, not on the **object**. When it runs, no instance exists yet, so you cannot touch `new Greeter()`. You can only change what Spring _will_ do when it builds it. Editing the finished object is the job of `BeanPostProcessor`, which comes later in the lifecycle (summary at the end).
 
----
+
 
 ## 1. Where it sits in the lifecycle
 
@@ -18,7 +18,7 @@ From your bean lifecycle lesson, the order is:
 
 So a BFPP is the last chance to change metadata. After step 2, the blueprints are treated as final.
 
----
+
 
 ## 2. Way one: implement `BeanFactoryPostProcessor`
 
@@ -108,7 +108,7 @@ public class AppConfig {
 
 The reason is timing. A non-static `@Bean` method needs an instance of `AppConfig`, which forces Spring to create `AppConfig` **early**, before the BFPP phase is finished. That early creation means `AppConfig` (and anything it autowires) skips normal post-processing, and Spring prints a warning. `static` lets Spring call the method without building `AppConfig` first. It is the same reason `PropertySourcesPlaceholderConfigurer` is always declared as a static `@Bean`.
 
----
+
 
 ## 3. Way two: `BeanDefinitionRegistryPostProcessor` (add or remove blueprints)
 
@@ -147,7 +147,7 @@ public class ExtraBeanRegistrar implements BeanDefinitionRegistryPostProcessor {
 
 **Order matters:** Spring runs _all_ `BeanDefinitionRegistryPostProcessor.postProcessBeanDefinitionRegistry(...)` calls first, then their `postProcessBeanFactory(...)` calls, then the plain BFPPs. So blueprints you add in the registry phase are visible to every plain BFPP.
 
----
+
 
 ## 4. Way three: the built-in BFPPs you already use
 
@@ -161,7 +161,7 @@ You have probably used BFPPs without knowing it:
 |`CustomScopeConfigurer`|Registers custom scopes into the factory.|
 |`EventListenerMethodProcessor`|Finds `@EventListener` methods.|
 
----
+
 
 ## 5. The annotation ways
 
@@ -225,7 +225,7 @@ Inside the registrar you call `importingClassMetadata.getAnnotationAttributes(En
 
 A close cousin is `ImportSelector`: instead of registering blueprints itself, it returns **class names** to import (`String[] selectImports(AnnotationMetadata)`), which is how `@EnableAutoConfiguration` works in Boot.
 
----
+
 
 ## 6. Way four: programmatic customizers (no BFPP class)
 
@@ -242,7 +242,7 @@ ctx.refresh();
 
 The lambda receives the `BeanDefinition` before the context refreshes. For your own bean definitions this is the lightest option. The BFPP is better when you want to change blueprints that come from _somewhere else_ (scanned classes, libraries, auto-configuration).
 
----
+
 
 ## 7. Ordering several BFPPs
 
@@ -258,7 +258,7 @@ public class MyTweaker implements BeanFactoryPostProcessor, Ordered {
 
 Spring's order is: `PriorityOrdered` first, then `Ordered`, then the rest.
 
----
+
 
 ## 8. Gotchas
 
@@ -268,7 +268,7 @@ Spring's order is: `PriorityOrdered` first, then `Ordered`, then the rest.
 4. **Edit only before refresh finishes.** After the BFPP phase, metadata changes are ignored for beans already built (singletons).
 5. **Bean names:** `@Component Greeter` becomes `greeter`; a `@Bean` method uses the method name. A wrong name makes `getBeanDefinition` throw `NoSuchBeanDefinitionException`.
 
----
+
 
 ## Related concept: `BeanPostProcessor` in a few lines
 
@@ -277,7 +277,7 @@ Spring's order is: `PriorityOrdered` first, then `Ordered`, then the rest.
 - change **how a bean will be built** → `BeanFactoryPostProcessor`
 - change **the built bean object** → `BeanPostProcessor`
 
----
+
 
 ## Quick recap
 

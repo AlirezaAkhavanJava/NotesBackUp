@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4d2d9671a4ad6a7a",
+        "id": "9ebc217697616a22",
         "type": "tabs",
         "children": [
           {
-            "id": "b0a5dcbf60d0609b",
+            "id": "deca573315cb22db",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Notes/Life-Language-Mindset/00 - Mindset/00 - The Seven Principles of Self-Mastery..md",
-                "mode": "source",
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/00 - Servlet.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00 - The Seven Principles of Self-Mastery."
+              "title": "00 - Servlet"
             }
           }
         ]
@@ -173,37 +173,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "b0a5dcbf60d0609b",
+  "active": "deca573315cb22db",
   "lastOpenFiles": [
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 11 (Exception Handling)/00 - Exception Handling in Spring MVC.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/43 - Servlet Container Thread Pool.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/39 - Multipart Requests and File Uploads.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/30 - Filter Registration and Ordering.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/29 - FilterChain.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/00 - Servlet.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 12 (JPA and Hibernate)/73 - findById.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 12 (JPA and Hibernate)/105 - Why adding Spring Data JPA crashes your app.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 12 (JPA and Hibernate)/104 - What Methods are inside an entity ?.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 15 (Spring AOP)/00 - What is AOP?.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/04 - BeanDefinition.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/05 - BeanFactoryPostProcessor ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/03 - BeanFactory ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/02 - Spring Container ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/01 - What is a Bean ? ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/00 - Spring vs Spring Boot ✧.md",
+    "1 - Notes/Life-Language-Mindset/00 - Mindset/00 - The Seven Principles of Self-Mastery..md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/48 - Scoping a bean to one profile.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/47 - MokitoBean and @Builder.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/46 - MockitoBean.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/45 - Environment Class.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/44 - Entities are not Spring beans.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/43 - DependsOn.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/42 - BFPP.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/40 - Bean Life-cycle ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/21 - XML configuration ✧.md",
     "1 - Notes/Life-Language-Mindset/images/TheHellILive1.png",
     "1 - Notes/Life-Language-Mindset/00 - Mindset",
     "1 - Notes/Life-Language-Mindset/images",
     "1 - Notes/Life-Language-Mindset",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/5 - Loggers/Log4J2/13 - Logging Facade vs Logging Implementation.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/5 - Loggers/Log4J2/11 - System.out and System.err.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/5 - Loggers/Log4J2/00 - Complete Mastery Roadmap.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/00 - What Is ORM and What Is Hibernate?.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/01 - The Hibernate Configuration Class.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/6 - Hibernate/2 - Hibernate.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/27 - ResultSetMetaData and DatabaseMetaData.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/26 - ResultSet Types and Concurrency Modes.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/25 - Generated Keys with JDBC.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/24 - Batch Updates with PreparedStatement.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/23 - Savepoints and Nested Transaction Workflows.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/22 - Transaction Isolation in JDBC.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/08 - JDBC PreparedStatement.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/21 - JDBC Transactions and Commit Rollback.md",
-    "18 - JDBC 🍩.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/14 - Connection Pooling in Plain Java (No Spring).md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/12 - Connecting to a Database in JDBC.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/41 - JDBC vs Spring JdbcTemplate vs Spring Data JPA.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/40 - JDBC Integration Testing with PostgreSQL.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/39 - JDBC Security and SQL Injection Prevention.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/38 - JDBC Performance and Query Optimization.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/37 - PostgreSQL JDBC Transactions.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/36 - PostgreSQL JDBC Prepared Statements.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/35 - PostgreSQL JDBC Driver Configuration.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 17 (JDBC)/34 - Database Connection Pool Exhaustion.md",
     "4 - Images/93ec9a31-3275-4c44-8977-4c118fc5b37c.png",
     "4 - Images/areasThread.png",
     "4 - Images/ThreadQueue.png",
@@ -220,7 +221,6 @@
     "4 - Images/SystemVsArch.png",
     "4 - Images/System Design.png",
     "4 - Images/Pasted image 20261124173005.png",
-    "4 - Images/13a2e454-c5b1-42f4-be5e-2b6cfa070ca3.png",
     "1 - Notes/Computer & Programming & Networking & CyberSecurity/G - Real World Applications/Untitled.canvas"
   ]
 }
