@@ -1,6 +1,10 @@
 
 
-In Spring Security, a "leak" almost always refers to the **security context leaking across threads or requests** — authentication data escaping the request it belongs to and showing up somewhere it shouldn't. It's not a memory leak in the GC sense; it's a correctness and security bug caused by how Spring stores the current user's identity.
+In Spring Security, a **security context leak** happens when authentication information (such as the current user's identity and authorities) is accidentally shared between threads or requests.
+
+For example, one user's authentication data might remain available when another request is being processed, potentially allowing the wrong user to access protected information.
+
+This is **not a memory leak** where objects remain in memory unnecessarily. It is a security problem caused by Spring Security's authentication data being available outside the request or thread where it should belong.
 
 **Where the leak comes from**
 

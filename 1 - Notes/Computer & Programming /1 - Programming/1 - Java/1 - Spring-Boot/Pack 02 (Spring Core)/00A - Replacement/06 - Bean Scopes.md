@@ -1,7 +1,7 @@
 ![[Spring Bean Scopes Infographic.png]]
 
 
-A **bean** is an object that the Spring IoC container creates and manages for you. A **bean scope** is the rule that decides how many instances of that bean exist and how long they live. In short, it answers: _when someone asks for this bean, do they get the same object or a new one?_
+ A **bean scope** is the rule that decides how many instances of that bean exist and how long they live. In short, it answers: _when someone asks for this bean, do they get the same object or a new one?_
 
 Scopes belong to the core **Spring Framework**, so they work the same in Spring Boot. Most of your classes will use the default scope, and you only switch when a bean must hold data that belongs to one request, one user, or one connection.
 
@@ -23,7 +23,7 @@ public class EmailService { }   // scope not written, so it is singleton
 |`application`|1 per `ServletContext`|The web app stops|Global web-level data|Yes|
 |`websocket`|1 per WebSocket session|The socket closes|Real-time chat state|Yes|
 
----
+
 
 ## 1. Singleton (the default)
 
@@ -61,7 +61,7 @@ public class CounterService {
 }
 ```
 
----
+
 
 ## 2. Prototype
 
@@ -86,7 +86,7 @@ Two catches:
 - Spring creates a prototype and then forgets it. `@PreDestroy` is **never called**, so you must clean up any resources yourself.
 - If you inject a prototype into a singleton, the singleton receives **one** prototype, once, at startup. To get a fresh one each time, inject `ObjectProvider<ReportGenerator>` and call `.getObject()` when you need it.
 
----
+
 
 ## 3. Request scope (web)
 
@@ -103,7 +103,7 @@ public class RequestContext {
 
 `@RequestScope` is a shortcut for `@Scope(value = "request", proxyMode = ScopedProxyMode.TARGET_CLASS)`. You can use either one, but the shortcut is shorter and already includes the proxy (see the next section).
 
----
+
 
 ## 4. Session scope (web)
 
@@ -120,7 +120,7 @@ public class ShoppingCart {
 
 User A and user B each get their own `ShoppingCart`. Since session data is kept in the HTTP session, make the bean `Serializable` if you run several servers.
 
----
+
 
 ## 5. Application and WebSocket scope (web)
 
@@ -140,7 +140,7 @@ public class ChatSession { }
 
 `websocket` gives one bean per WebSocket session, and it only works when WebSocket support is configured.
 
----
+
 
 ## Why request and session beans need a proxy
 
@@ -156,7 +156,7 @@ Controller (singleton) ──holds──> proxy ──finds──> real RequestC
 
 Also, web scopes only work **inside a web request**. In a background thread, a scheduled job, or a plain unit test, there is no request, and you get `No thread-bound request found`.
 
----
+
 
 ## What you will use in real projects
 
@@ -166,17 +166,6 @@ Controller, Service, Repository, Component, Configuration  ->  singleton
 
 You reach for `request`, `session`, `prototype`, or `websocket` only when a bean must hold data tied to a specific request, user, or connection.
 
----
 
-## What I fixed in your note
-
-1. **Shopping cart under prototype:** prototype gives a new object per `getBean()` call, not per user. "Each user needs a different cart" is session scope, so I kept the cart only there. This also removed the duplicate.
-2. **Prototype diagram:** it said "Request 1 / Request 2", which reads like HTTP requests. They are requests to the container for the bean.
-3. **"In Spring Boot":** scopes come from the Spring Framework, not Boot specifically.
-4. **Missing proxy explanation:** injecting a request or session bean into a singleton fails without a scoped proxy.
-5. **Missing prototype destroy behavior and the singleton-injection catch.**
-6. **Duplicated `@Scope("request")` and `@RequestScope` examples:** merged into one.
-7. **"Singleton: one per container":** more precisely, one per bean definition per container. The container is the unit that matters here, so I kept the simpler wording.
-8. **Removed filler:** the redundant `@Scope("singleton")` example on `UserService`, repeated "common use" bullet lists, and the long ASCII memory diagrams, which the table now covers.
 
 [[Spring Framework]]

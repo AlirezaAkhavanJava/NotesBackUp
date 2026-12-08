@@ -107,12 +107,6 @@ public class DemoApplication {
 }
 ```
 
-Line by line:
-
-1. `SpringApplication.run(...)` starts the app and returns the context.
-2. `ctx.getBeanFactory()` gives you the underlying `ConfigurableListableBeanFactory`, which can look up definitions.
-3. `getBeanDefinition("userService")` fetches the recipe by bean name. The name must exist, or you get a `NoSuchBeanDefinitionException`.
-4. The next lines read the stored settings. For a normal service you will see the full class name, an empty scope (which means singleton), `false`, and `false`.
 
 Note that `getScope()` returns an **empty string** when you did not set one. Spring treats that as the default, singleton.
 
@@ -155,15 +149,6 @@ GreetingService s = ctx.getBean(GreetingService.class);
 System.out.println(s.greet("Ana"));
 ```
 
-Walk through it:
-
-1. `GenericApplicationContext` is a bare container with no annotation scanning, so nothing is registered for you.
-2. `BeanDefinitionBuilder.genericBeanDefinition(...)` starts a recipe for the class.
-3. `addConstructorArgValue("Hello")` records the argument Spring must pass to the constructor.
-4. `setScope(...)` and `setLazyInit(true)` fill in two more fields. Because it is lazy, the object is not created until it is first requested.
-5. `registerBeanDefinition("greetingService", def)` stores the recipe under a name. **No object exists yet.**
-6. `ctx.refresh()` starts the container. Spring processes definitions here.
-7. `getBean(...)` is the first moment the real `GreetingService` is built, because the definition said lazy.
 
 Spring 5 and later also has a shortcut: `ctx.registerBean(GreetingService.class, () -> new GreetingService("Hello"))`, which builds a definition with a supplier for you.
 
@@ -211,26 +196,6 @@ You will not edit definitions in everyday app code, but these features all depen
 |Scoped proxies (`@RequestScope`)|Spring registers an extra proxy definition that points to the real one|
 
 The Boot auto-configuration row is worth thinking about. When Boot says "no DataSource bean configured, so I will create one", it is checking the registry of definitions and deciding whether to add one.
-
-
-
-## 9. Common mistakes
-
-1. **Mixing up definition and instance.** Changing a `BeanDefinition` after the singleton exists has no effect on the already-built object. Edit it before creation.
-2. **Doing it too late.** Use `BeanFactoryPostProcessor`, not `BeanPostProcessor`, to change definitions.
-3. **Wrong bean name.** `getBeanDefinition` throws if the name does not exist. A `@Component` named `UserService` gets the default name `userService` (first letter lowercase).
-4. **Expecting `getScope()` to say "singleton".** It is empty unless you set it.
-5. **Injecting beans into a post-processor.** It forces early creation and often causes confusing warnings.
-
-
-
-## 10. Related concept: BeanDefinitionRegistry
-
-A **`BeanDefinitionRegistry`** is the storage that holds all definitions, keyed by bean name. It has methods such as `registerBeanDefinition`, `removeBeanDefinition`, `getBeanDefinition`, and `containsBeanDefinition`. `DefaultListableBeanFactory` is the main class that implements it, and `ApplicationContext` uses one inside. When people say "Spring registered a bean", they mean a definition was added to this registry.
-
-For comparison with CDI, which you just learned: CDI keeps similar metadata in its `Bean<T>` and `BeanAttributes` objects, and a CDI extension can observe and change that metadata during discovery. The idea is the same: describe the bean first, build it later.
-
-
 
 ## Summary
 

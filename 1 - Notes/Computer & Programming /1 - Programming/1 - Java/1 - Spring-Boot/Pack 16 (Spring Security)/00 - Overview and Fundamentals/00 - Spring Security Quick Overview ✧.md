@@ -87,9 +87,9 @@ The five boolean methods are account-state flags Spring Security checks before a
 
 ```java
 @Service
+@RequiredArgsConstructor
 public class CustomUserDetailsService implements UserDetailsService {
     private final UserRepository repo;
-    public CustomUserDetailsService(UserRepository repo) { this.repo = repo; }
 
     @Override
     public UserDetails loadUserByUsername(String username) {
