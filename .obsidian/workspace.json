@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "9bd7e01c2e1027af",
+        "id": "1cb87a0db8155a90",
         "type": "tabs",
         "children": [
           {
-            "id": "98b866305a4913b5",
+            "id": "ab1f62ef460820d5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/05 - Collection Framework's Hierarchy.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "05 - Collection Framework's Hierarchy"
             }
           }
         ]
@@ -170,6 +174,22 @@
   },
   "active": "3535a2e099904c39",
   "lastOpenFiles": [
+    "4 - Images/Collection.png",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/04 - Collection.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/03 - Java Utility Classes.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/02 - Generics in Java.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/00 - Data Structures ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/01 - Big O.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/42 - WeakHashMap.md",
+    "1 - Notes/Computer & Programming /1 - Programming/13 - C programming language/Pack 9 (Dynamic Memory Management)/00 - C Memory Model.md",
+    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/01 - SQL Queries & Commands/10 - INSERT using SELECT.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 07 (Spring Web and MVC)/00 - Dispatcher Servlet Request flow.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/09 - What is Bean Instantiation ? ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/10 - @ConfigurationProperties.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/11 - Configuration Class ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/08 - Bean Definition Registration ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/12 - Configuration files in a raw Spring app.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/14 - Database Configuration.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/06 - Bean Scopes.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/28 - Where to Use Each Bean Scope.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - DependsOn.md",
@@ -180,22 +200,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/08 - Annotations That Configure a BeanDefinition.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/02 - Types of Threads (Kernel & Platform & Virtual).md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/00 - What is a Process? ⋅.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/01 - What is a Thread ? ⋅.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/11 - Thread Life-cycle Control.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/10 - Thread State in Java (Life-cycle).md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/09 - Creation of Threads ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/08 - The Thread Class ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/07 - What is Runnable ?.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/06 - Concurrency and Concurrent Package ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/03 - The History of Web Security ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/02 - What Is Spring Security ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/00 - Spring Security Quick Overview ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/14 - Method Security/03 - PostAuthorize.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/01 - Understanding Data Leaks ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/23 - Production Ready Example.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/22 - Production-Ready UserDetails, UserEntity, Roles and Permissions.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 16 (Spring Security)/00 - Overview and Fundamentals/21 - Designing pattern that must be followed.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 06 (Servlet)/00 - Servlet.md",
     "1 - Notes/Life-Language-Mindset/images/TheHellILive1.png",
     "1 - Notes/Life-Language-Mindset/00 - Mindset",
     "1 - Notes/Life-Language-Mindset/images",

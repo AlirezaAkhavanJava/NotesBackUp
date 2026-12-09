@@ -1,46 +1,8 @@
 
 
-## The full hierarchy diagram
-
-```
-                          Iterable<T>
-                              │
-                          Collection<E>
-                    ┌─────────┼──────────┐
-                    │         │          │
-                 List<E>    Set<E>     Queue<E>
-                    │         │          │
-      ┌─────────────┤    ┌────┼────┐     │
-      │             │    │    │    │     │
- ArrayList    LinkedList │  HashSet│   Deque<E>
-      │           (also  │    │    │     │
-      │          a Deque)│    │ LinkedHashSet
-      │                  │    │              ┌──────┼──────┐
-      │              SortedSet<E>            │      │      │
-      │                  │                ArrayDeque│  LinkedList
-Vector (legacy)       TreeSet             (also a   │ (also a List)
-      │                                      Queue) │
-   Stack (legacy)                                 PriorityQueue
-                                                  (implements Queue,
-                                                   not Deque)
+![[Collection.png]]
 
 
-                          Map<K,V>  ← SEPARATE hierarchy (NOT a Collection)
-                    ┌──────────┼──────────┐
-                    │          │          │
-                HashMap   SortedMap<K,V>  │
-                    │          │       LinkedHashMap
-              LinkedHashMap  TreeMap    (insertion/access order)
-             (also here,
-              subtype of
-              HashMap)
-                    │
-              Hashtable (legacy)
-                    │
-              Properties (legacy)
-```
-
----
 
 ## Layer 1: The root interfaces
 
