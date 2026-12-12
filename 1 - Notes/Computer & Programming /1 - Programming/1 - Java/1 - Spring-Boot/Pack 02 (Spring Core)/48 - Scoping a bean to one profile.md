@@ -4,7 +4,7 @@
 
 This is how you keep one interface with several implementations, such as a fake payment service for development and a real one for production, and let Spring pick the right one for the environment. The code that _uses_ the interface never changes and never knows which version it got.
 
----
+
 
 ## What happens at startup
 
@@ -22,7 +22,7 @@ Understanding the order of events explains every rule in this note.
 
 The filtering happens at step 3, before anything is built. So a `prod`-only bean in a `dev` run isn't "turned off". It was never a candidate. That's why trying to inject it in dev fails at startup instead of giving you a `null` at runtime. Failing early like this is what you want.
 
----
+
 
 ## Three places to put `@Profile`
 
@@ -97,7 +97,7 @@ public class DevDataSeeder {
 
 If `dev` isn't active, the **whole class is skipped**, including both `@Bean` methods and any `@Import` or `@ComponentScan` on it. You write `@Profile` once instead of on every method.
 
----
+
 
 ## Two traps: too many candidates, or none
 
@@ -118,7 +118,7 @@ Now the opposite. Your beans are gated on `dev` and `prod`, and you start the ap
 
 The check to remember: **for every profile you might run, is there exactly one implementation?**
 
----
+
 
 ## Making sure one implementation always exists
 
@@ -157,7 +157,7 @@ The following 1 profile is active: "prod"
 No active profile set, falling back to 1 default profile: "default"
 ```
 
----
+
 
 ## Testing which bean got wired
 
@@ -177,7 +177,7 @@ class PaymentServiceProfileTest {
 
 `@ActiveProfiles("dev")` starts the test context with `dev` active. Write one test per profile you rely on, so that a wrong profile setup fails in your build instead of in production.
 
----
+
 
 ## All together: an `EmailSender`
 
@@ -220,13 +220,13 @@ SPRING_PROFILES_ACTIVE=prod java -jar app.jar   # prod → SendGrid sender
 
 The business class `OverdueNotificationService` is identical in both runs.
 
----
+
 
 ## Related concept in short
 
 **`@Primary` and `@Qualifier`** also choose between several beans of the same type, but they work differently. `@Primary` marks one bean as the default winner, and `@Qualifier("name")` picks one by name at the injection point. All the candidates still _exist_. `@Profile` decides which beans exist at all, based on the environment. Use `@Profile` for "which implementation for this environment" and `@Qualifier` or `@Primary` for "which of several that are all present."
 
----
+
 
 
 

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/05 - Collection Framework's Hierarchy.md",
+                "file": "1 - Notes/Life-Language-Mindset/00 - Mindset/00 - The Seven Principles of Self-Mastery..md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05 - Collection Framework's Hierarchy"
+              "title": "00 - The Seven Principles of Self-Mastery."
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 394.4623908996582
+    "width": 415.3692817687988
   },
   "right": {
     "id": "318802b81bf4bc9f",
@@ -172,34 +172,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "3535a2e099904c39",
+  "active": "ab1f62ef460820d5",
   "lastOpenFiles": [
-    "4 - Images/Collection.png",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/04 - Collection.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/03 - Java Utility Classes.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/02 - Generics in Java.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/00 - Data Structures ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/01 - Big O.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 06 (Colllection)/42 - WeakHashMap.md",
-    "1 - Notes/Computer & Programming /1 - Programming/13 - C programming language/Pack 9 (Dynamic Memory Management)/00 - C Memory Model.md",
-    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/01 - SQL Queries & Commands/10 - INSERT using SELECT.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 07 (Spring Web and MVC)/00 - Dispatcher Servlet Request flow.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/09 - What is Bean Instantiation ? ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/10 - @ConfigurationProperties.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/11 - Configuration Class ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/08 - Bean Definition Registration ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/12 - Configuration files in a raw Spring app.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/14 - Database Configuration.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/06 - Bean Scopes.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/05 - BeanFactoryPostProcessor (BFPP) ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/06 - No BeanFactoryPostProcessor.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/48 - Scoping a bean to one profile.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/28 - Where to Use Each Bean Scope.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - DependsOn.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - @Scope, @RequestScope, @SessionScope.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/04 - BeanDefinition ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/03 - BeanFactory ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/26 - Qualifier.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/08 - Annotations That Configure a BeanDefinition.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/02 - Types of Threads (Kernel & Platform & Virtual).md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/00 - What is a Process? ⋅.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/24 - Stereotype annotations ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/34 - Profiles.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/33 - Profiles.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/23 - Component-Scan ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/22 - Component-scan in XML ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/21 - XML configuration ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/20 - Spring Core with XML Configuration.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/19 - Spring Boot application.properties, Spring Data JPA, Hibernate, and Database Configurations.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/18 - JPA and Hibernate Configuration in Spring Boot 4.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/17 - How to design with @Configuration.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/16 - How @Configuration Works.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/15 - Database Configuration in Spring Boot.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/14 - Database Configuration.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/13 - Convention over Configuration ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/12 - Configuration files in a raw Spring app.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/11 - Configuration Class ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 03 (Spring Boot Configuration)/10 - @ConfigurationProperties.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/23 - Component-Scan ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/22 - Component-scan in XML ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/21 - XML configuration ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/20 - Spring Core with XML Configuration.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/19 - Spring Boot application.properties, Spring Data JPA, Hibernate, and Database Configurations.md",
+    "4 - Images/Collection.png",
     "1 - Notes/Life-Language-Mindset/images/TheHellILive1.png",
     "1 - Notes/Life-Language-Mindset/00 - Mindset",
     "1 - Notes/Life-Language-Mindset/images",
@@ -219,7 +220,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 33 (Spring for Apache Kafka)",
     "4 - Images/SystemVsArch.png",
     "4 - Images/System Design.png",
-    "4 - Images/Pasted image 20261124173005.png",
     "1 - Notes/Computer & Programming & Networking & CyberSecurity/G - Real World Applications/Untitled.canvas"
   ]
 }
