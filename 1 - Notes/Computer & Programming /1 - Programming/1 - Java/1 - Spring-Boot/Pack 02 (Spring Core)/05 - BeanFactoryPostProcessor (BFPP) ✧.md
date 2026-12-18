@@ -1,7 +1,7 @@
 
 
 
-A `BeanFactoryPostProcessor` (BFPP) is a Spring hook that runs after Spring has read every `BeanDefinition` (the metadata blueprints from your last lesson) but before Spring has created a single regular bean. It receives the whole bean factory, so it can read and edit any blueprint: change a scope, flip a bean to lazy, add a property value, swap the class, or point it at a different init method.
+A `BeanFactoryPostProcessor` (BFPP) is a Spring [^1]hook that runs after Spring has read every `BeanDefinition` (the metadata blueprints from your last lesson) but before Spring has created a single regular bean. It receives the whole bean factory, so it can read and edit any blueprint: change a scope, flip a bean to lazy, add a property value, swap the class, or point it at a different init method.
 
 The key idea is that a BFPP works on the **blueprint**, not on the **object**. When it runs, no instance exists yet, so you cannot touch `new Greeter()`. You can only change what Spring _will_ do when it builds it. Editing the finished object is the job of `BeanPostProcessor`, which comes later in the lifecycle (summary at the end).
 
@@ -293,3 +293,5 @@ Spring's order is: `PriorityOrdered` first, then `Ordered`, then the rest.
 
 
 [[Spring Framework]]
+
+[^1]: In programming, a **hook** is a predefined point in a framework's execution where you can insert your own code to customize or influence its behavior.
