@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow.md",
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/00 - How OOP is related to the IoC.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05 - Spring Web Application Bean Request Flow"
+              "title": "00 - How OOP is related to the IoC"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 369.9967231750488
+    "width": 356.8813362121582,
+    "collapsed": true
   },
   "right": {
     "id": "318802b81bf4bc9f",
@@ -174,12 +175,16 @@
   },
   "active": "91cd82359ecc0d1b",
   "lastOpenFiles": [
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/04 - Bean Scopes.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/03 - What is a Bean and how to create one ? ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/02 - Spring Container ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/02 - Constructor call.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/00 - How OOP is related to the IoC.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/02 - Spring Container ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/6 - Redis/00 - Redis Fundamentals/00 - What Is Redis.md",
+    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/7 - Database design",
+    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/00 - What is SQL ?.md",
+    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/01 - SQL Queries & Commands/00 - DDL commands in PostgreSQL ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/04 - Bean Scopes.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/03 - What is a Bean and how to create one ? ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/02 - Constructor call.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/01 - Spring vs Spring Boot ✧.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/9 - JavaFX/01 - CSS and FXML in JavaFX.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/9 - JavaFX/00 - What is JavaFX.md",
@@ -200,16 +205,12 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/06 - Styling and Customization/00 - Look and Feel.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/06 - Styling and Customization",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/05 - Models and Data/03 - Document Model.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/05 - Models and Data/02 - TableModel and DefaultTableModel.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/05 - Models and Data/01 - ListModel and DefaultListModel.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/05 - Models and Data/00 - Swing Models.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/05 - Models and Data",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/04 - Event Handling",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/03 - Layout Managers",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/02 - Components",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/01 - Windows and Containers",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/00 - Fundamentals",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/create-swing-structure.sh",
     "4 - Images/Collection.png",
     "1 - Notes/Life-Language-Mindset/images/TheHellILive1.png",
     "4 - Images/93ec9a31-3275-4c44-8977-4c118fc5b37c.png",

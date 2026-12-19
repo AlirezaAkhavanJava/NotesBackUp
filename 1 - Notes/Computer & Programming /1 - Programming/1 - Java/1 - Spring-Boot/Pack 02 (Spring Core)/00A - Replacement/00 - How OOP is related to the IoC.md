@@ -11,6 +11,8 @@ UserService service = new UserService(repository);
 
 IoC flips that around. You don't call `new` anymore — you ask a container for what you need, and it hands it to you. That's the "inversion" in Inversion of Control: control over creating objects moves out of your code and into the container.
 
+> You simply say i need this object and container hand it to you.
+
 The thing that actually makes this happen is Dependency Injection (DI). A dependency is just an object your class needs to do its job — `UserService` needs a `UserRepository`. Injection means the container pushes that dependency in for you instead of your class going out and grabbing it itself:
 
 ```java
