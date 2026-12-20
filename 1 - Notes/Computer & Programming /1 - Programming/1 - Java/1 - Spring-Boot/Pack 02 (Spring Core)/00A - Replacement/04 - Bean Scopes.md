@@ -1,4 +1,4 @@
-A **bean scope** is the rule that decides how many instances of a bean exist and how long each one sticks around. Put simply, it answers: when someone asks for this bean, do they get the same object back, or a brand new one?
+A **bean scope** is the rule that decides **how many instances of a bean exist and how long each one sticks around.** Put simply, it answers: when [^1]someone asks for this bean, do they get the same object back, or a brand new one?
 
 Scopes are part of the core Spring Framework, so they work exactly the same in Spring Boot — nothing Boot-specific here. Most of your classes will just use the default scope, and you only reach for something else when a bean needs to hold data tied to one request, one user, or one connection.
 
@@ -35,7 +35,7 @@ System.out.println(a == b); // true
 
 `@Scope("singleton")` is optional — it's already the default. Services and repositories almost always want exactly one shared object, so this fits them perfectly.
 
-Here's the rule to actually remember: a singleton is shared across every user and every thread hitting your app, so it needs to be stateless (or immutable). Get this wrong and you've got a bug waiting to happen:
+Here's the rule to actually remember: a singleton is shared across every user and every thread hitting your app, so it needs to be `stateless` (or immutable). Get this wrong and you've got a bug waiting to happen:
 
 ```java
 @Service
@@ -53,6 +53,20 @@ public class CounterService {
     public int next(int value) { return value + 1; }
 }
 ```
+
+## Tips : 
+
+ Singleton does NOT mean only one user can use the object at a time.
+ 
+Imagine 100 users sending payment requests simultaneously:
+
+- All requests can use the same `PaymentService` instance.
+    
+- Multiple threads can execute its methods concurrently.
+    
+- Spring does not automatically make the bean thread-safe.
+
+This is why singleton services should generally be stateless: avoid storing user-specific or request-specific data in mutable instance fields.
 
 ## 2. Prototype
 
@@ -148,3 +162,5 @@ Controller, Service, Repository, Component, Configuration  ->  singleton
 `request`, `session`, `prototype`, `websocket` — these only come up when a bean genuinely needs to hold data tied to one specific request, user, or connection. Everything else, singleton's your default and that's fine.
 
 [[Spring Framework]]
+
+[^1]: *means another part of your application requesting a bean from the Spring IoC Container.

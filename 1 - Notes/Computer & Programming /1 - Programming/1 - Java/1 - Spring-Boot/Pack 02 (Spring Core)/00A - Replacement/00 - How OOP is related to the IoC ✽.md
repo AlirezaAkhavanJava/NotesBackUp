@@ -37,7 +37,8 @@ So why go through all this? A few reasons:
 
 ```java
 public class UserService {
-    private final UserRepository repository = new UserRepository(); // hardcoded
+    private final UserRepository repository = 
+	    new UserRepository(); // hardcoded
     ...
 }
 
@@ -64,5 +65,8 @@ void testFindUser() {
 No container, no database, nothing — `FakeUserRepository` is just something simple holding a `Map` in memory, returning whatever you feed it. Runs instantly, same result every time, and the only way it fails is if your actual logic is broken.
 
 That's the gap `new` leaves you stuck in — hardcode the dependency inside the class and you've locked every test of that class to a real repository too, no way around it except editing the source itself.
+
+
+
 
 [[Spring Framework]]
