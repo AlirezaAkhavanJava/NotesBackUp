@@ -128,4 +128,4 @@ WHERE EXISTS (SELECT 1
 
 
 
-##### Tags : [[00 - What is SQL ?]]
+##### Tags : [[00 - What is SQL ? ✽]]

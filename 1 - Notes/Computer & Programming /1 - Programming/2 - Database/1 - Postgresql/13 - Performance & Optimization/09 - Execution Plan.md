@@ -54,4 +54,4 @@ Execution plans are crucial for query tuning—slow queries often show expensive
 
 
 
-###### tags : [[00 - What is SQL ?]]
+###### tags : [[00 - What is SQL ? ✽]]

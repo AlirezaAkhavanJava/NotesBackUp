@@ -94,4 +94,4 @@ Spring Boot App  →  HikariCP Connection  →  PostgreSQL Session
 
 
 
-##### Tags : [[00 - What is SQL ?]]
+##### Tags : [[00 - What is SQL ? ✽]]

@@ -85,4 +85,4 @@ GROUP BY d.year, p.category;
 ---
 
 
-##### Tags : [[00 - What is SQL ?]]
+##### Tags : [[00 - What is SQL ? ✽]]

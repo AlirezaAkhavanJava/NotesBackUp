@@ -355,4 +355,4 @@ Query with SQL
 
 
 [[1 -  SQLITE3]]
-[[00 - What is SQL ?]]
+[[00 - What is SQL ? ✽]]

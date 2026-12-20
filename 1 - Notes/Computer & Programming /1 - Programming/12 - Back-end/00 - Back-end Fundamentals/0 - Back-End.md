@@ -56,6 +56,6 @@ In summary, the back-end is the backbone of an application, ensuring data manage
 [[00 - What is Git ? ✧]]
 [[00 - What Is ORM and What Is Hibernate?]]
 [[18 - JDBC 🍩]]
-[[00 - What is SQL ?]]
+[[00 - What is SQL ? ✽]]
 [[1 - HTTP]]
 [[2 - Tags/Pro/CS/Linux|Linux]]

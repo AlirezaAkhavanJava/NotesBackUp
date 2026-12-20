@@ -273,4 +273,4 @@ SELECT CONCAT('Today is ', TO_CHAR(NOW(),'Day, DD Mon YYYY')) AS today;
 
 
 
-#### Tags : [[00 - What is SQL ?]]
+#### Tags : [[00 - What is SQL ? ✽]]

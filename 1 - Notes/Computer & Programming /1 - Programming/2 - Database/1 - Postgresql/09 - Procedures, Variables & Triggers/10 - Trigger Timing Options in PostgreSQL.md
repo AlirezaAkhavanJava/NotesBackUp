@@ -59,4 +59,4 @@ EXECUTE FUNCTION log_user_updates();
 |**INSTEAD OF**|View|Allow writes to views|
 
 
-###### Tags : [[00 - What is SQL ?]]
+###### Tags : [[00 - What is SQL ? ✽]]

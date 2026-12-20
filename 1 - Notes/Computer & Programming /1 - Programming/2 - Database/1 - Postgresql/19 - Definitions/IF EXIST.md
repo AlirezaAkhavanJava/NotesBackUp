@@ -219,4 +219,4 @@ END $$;
 Use this guide to **write safe, idempotent, production-grade DDL**.
 
 
-[[00 - What is SQL ?]]
+[[00 - What is SQL ? ✽]]

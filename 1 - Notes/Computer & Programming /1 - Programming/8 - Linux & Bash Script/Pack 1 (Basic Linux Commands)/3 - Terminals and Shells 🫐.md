@@ -56,5 +56,5 @@ So, when you open a terminal:
     
 
 
-##### Tags : [[00 - What is SQL ?]]
+##### Tags : [[00 - What is SQL ? ✽]]
 [[Linux]]

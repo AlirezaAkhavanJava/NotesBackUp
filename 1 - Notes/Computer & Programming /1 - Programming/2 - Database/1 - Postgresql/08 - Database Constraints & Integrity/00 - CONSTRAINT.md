@@ -181,4 +181,4 @@ Constraints ensure data quality and enforce rules:
     
 
 ---
-#### Tags : [[00 - What is SQL ?]]
+#### Tags : [[00 - What is SQL ? ✽]]

@@ -157,4 +157,4 @@ Now PostgreSQL uses the index — faster!
 ---
 
 
-##### Tags : [[00 - What is SQL ?]]
+##### Tags : [[00 - What is SQL ? ✽]]

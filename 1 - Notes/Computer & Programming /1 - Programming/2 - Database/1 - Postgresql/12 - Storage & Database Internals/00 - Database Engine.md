@@ -231,4 +231,4 @@ Internally, PostgreSQL indexes are **B-trees** by default.
 ---
 
 
-##### Tags: [[00 - What is SQL ?]]
+##### Tags: [[00 - What is SQL ? ✽]]

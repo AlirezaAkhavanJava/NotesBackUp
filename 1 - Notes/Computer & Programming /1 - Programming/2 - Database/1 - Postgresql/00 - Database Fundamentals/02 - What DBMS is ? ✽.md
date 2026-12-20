@@ -22,7 +22,10 @@ DBMS handles tasks like data organization, query processing, transaction managem
 - **Network DBMS**: Uses a graph structure for data relationships.
 - **Object-Oriented DBMS**: Integrates object-oriented programming principles.
 
+![[87b98f0c-952a-43a5-88de-2a035f185ac5.png]]
+
 DBMS is essential for applications requiring efficient data management, such as web applications, enterprise systems, and data analytics platforms.
 
+
+
 [[PostgreSQL]]
-[[Data-base]]

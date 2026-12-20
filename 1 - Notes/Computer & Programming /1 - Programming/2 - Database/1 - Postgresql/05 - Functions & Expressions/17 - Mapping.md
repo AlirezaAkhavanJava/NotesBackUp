@@ -234,4 +234,4 @@ GROUP BY department_id;
 ---
 
 
-### [[00 - What is SQL ?]]
+### [[00 - What is SQL ? ✽]]

@@ -246,4 +246,4 @@ Now `POST /employees?name=Ethan&salary=7000` → runs the stored procedure.
 
 
 
-##### Tags : [[00 - What is SQL ?]]
+##### Tags : [[00 - What is SQL ? ✽]]

@@ -232,4 +232,4 @@ SELECT * FROM pg_indexes WHERE tablename = 'users';
 
 
 
-###### Tags : [[00 - What is SQL ?]]
+###### Tags : [[00 - What is SQL ? ✽]]

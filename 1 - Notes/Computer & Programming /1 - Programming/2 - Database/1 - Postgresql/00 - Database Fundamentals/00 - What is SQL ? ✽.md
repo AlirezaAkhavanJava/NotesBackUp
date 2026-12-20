@@ -4,7 +4,7 @@ SQL (Structured Query Language) is a standardized programming language used for 
 
 It enables users to perform CRUD operations on data, define database structures, set permissions, and execute administrative tasks.
 
-SQL is widely supported by DMS (database management systems) such as MySQL, PostgreSQL, SQLite, Oracle, and Microsoft SQL Server.
+SQL is widely supported by DMS such as MySQL, PostgreSQL, SQLite, Oracle, and Microsoft SQL Server.
 
 
 ## Key Functions of SQL

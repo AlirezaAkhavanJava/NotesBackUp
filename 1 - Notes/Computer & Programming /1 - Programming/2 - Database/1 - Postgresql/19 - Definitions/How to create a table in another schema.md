@@ -68,4 +68,4 @@ SHOW search_path;
 
 
 
-##### Tags : [[00 - What is SQL ?]]
+##### Tags : [[00 - What is SQL ? ✽]]

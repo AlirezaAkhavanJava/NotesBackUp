@@ -142,4 +142,4 @@ deleted_at
 One important detail: **`CURRENT_TIMESTAMP` is UTC**, not your machine's local timezone.
 
 
-[[00 - What is SQL ?]]
+[[00 - What is SQL ? ✽]]

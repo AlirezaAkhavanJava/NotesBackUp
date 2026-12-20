@@ -90,5 +90,5 @@ CREATE TABLE accounts (
 **Definition:** `DEFAULT` provides an automatic value for a column when an `INSERT` does not explicitly supply one.
 
 
-[[00 - What is SQL ?]]
+[[00 - What is SQL ? ✽]]
 [[1 -  SQLITE3]]

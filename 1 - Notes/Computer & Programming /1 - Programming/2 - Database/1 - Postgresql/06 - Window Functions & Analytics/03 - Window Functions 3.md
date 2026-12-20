@@ -289,4 +289,4 @@ See the difference? (Should be same here because dates are unique)
 
 
 
-### Tags : [[00 - What is SQL ?]]
+### Tags : [[00 - What is SQL ? ✽]]

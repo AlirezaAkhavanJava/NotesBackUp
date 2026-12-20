@@ -221,4 +221,4 @@ NOTICE:  Total: 152, AvgScore: 87.3
 
 
 
-##### Tags : [[00 - What is SQL ?]]
+##### Tags : [[00 - What is SQL ? ✽]]

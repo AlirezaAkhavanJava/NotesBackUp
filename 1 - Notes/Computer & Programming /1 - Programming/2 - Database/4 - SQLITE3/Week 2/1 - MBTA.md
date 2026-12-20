@@ -202,5 +202,5 @@ ANSWERS
 
 
 
-[[00 - What is SQL ?]]
+[[00 - What is SQL ? ✽]]
 [[1 -  SQLITE3]]

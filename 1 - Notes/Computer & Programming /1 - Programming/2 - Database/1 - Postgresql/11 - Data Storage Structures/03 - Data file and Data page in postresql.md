@@ -195,4 +195,4 @@ If you're building high-performance systems:
 
 
 
-###### Tags : [[00 - What is SQL ?]]
+###### Tags : [[00 - What is SQL ? ✽]]

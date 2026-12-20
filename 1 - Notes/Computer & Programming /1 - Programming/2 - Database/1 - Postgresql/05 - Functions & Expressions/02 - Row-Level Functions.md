@@ -386,4 +386,4 @@ Row-level functions are your **per-row transformers**, auditors, and triggers â€
 
 
 
-### Tags : [[00 - What is SQL ?]]
+### Tags : [[00 - What is SQL ? âœ½]]

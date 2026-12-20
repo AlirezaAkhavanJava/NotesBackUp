@@ -82,4 +82,4 @@ WHERE department_id = 10;
     
 
 ---
-##### Tags :[[00 - What is SQL ?]]
+##### Tags :[[00 - What is SQL ? ✽]]

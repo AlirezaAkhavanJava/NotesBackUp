@@ -184,4 +184,4 @@ pg_repack -t users mydb
 ---
 
 
-###### Tags : [[00 - What is SQL ?]]
+###### Tags : [[00 - What is SQL ? ✽]]

@@ -233,4 +233,4 @@ WHERE NOT EXISTS (SELECT 1 ...)           -- anti-join
 ```
 
 
-##### Tags ; [[00 - What is SQL ?]]
+##### Tags ; [[00 - What is SQL ? ✽]]
