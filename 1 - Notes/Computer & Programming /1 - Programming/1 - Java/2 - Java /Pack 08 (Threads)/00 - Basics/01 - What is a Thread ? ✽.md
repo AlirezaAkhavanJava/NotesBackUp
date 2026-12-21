@@ -1,4 +1,5 @@
 
+[Threads](https://www.youtube.com/watch?v=5sw9XJokAqw)
 
 **A thread is a single path of execution within a process**, and it's the unit the OS scheduler assigns to a CPU core. Every line of Java code you write executes on some thread, and the `Thread` class is how you create threads and inspect their state. This lesson covers what information a thread maintains, what a `Thread` object actually represents, the six states Java reports for it, and the distinction between platform and virtual threads.
 
