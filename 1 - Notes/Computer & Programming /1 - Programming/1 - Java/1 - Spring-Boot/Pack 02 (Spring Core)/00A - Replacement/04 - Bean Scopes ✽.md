@@ -1,4 +1,4 @@
-Bean scope is just the rule Spring uses to answer one question: when something asks the container for a bean, does it get the exact same object back every time, or a fresh one? That's it — that's the whole concept. It's part of core Spring, not a Boot feature, so it behaves identically whether you're running Boot or plain Spring.
+Bean scope is just the rule Spring uses to answer one question: **when something asks the container for a bean, does it get the exact same object back every time, or a fresh one?** That's it — that's the whole concept. It's part of core Spring, not a Boot feature, so it behaves identically whether you're running Boot or plain Spring.
 
 Most of your beans never think about this. They just sit there as singletons and get shared everywhere. You only start caring about scope the moment a bean needs to hold data tied to _one_ request, _one_ user session, or _one_ connection — because sharing that kind of data would be a disaster.
 

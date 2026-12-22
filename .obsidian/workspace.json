@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "125d1c4bc874c675",
+        "id": "8fa9d6f1545ae910",
         "type": "tabs",
         "children": [
           {
-            "id": "92727444ac7a5383",
+            "id": "2b0ee0d5ef05baf4",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "05 - Spring Web Application Bean Request Flow"
             }
           }
         ]
@@ -76,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 398.8341865539551
+    "width": 398.8341865539551,
+    "collapsed": true
   },
   "right": {
     "id": "318802b81bf4bc9f",
@@ -168,13 +173,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "3535a2e099904c39",
+  "active": "2b0ee0d5ef05baf4",
   "lastOpenFiles": [
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/06 - Stateful and Stateless.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - What is a Jar and War.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/04 - Bean Scopes ✽.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/03 - What is a Bean and how to create one ? ✽.md",
+    "1 - Notes/Life-Language-Mindset/00 - Mindset/00 - The Seven Principles of Self-Mastery..md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/06 - No BeanFactoryPostProcessor.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/05 - BeanFactoryPostProcessor (BFPP) ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/02 - Spring Container ✧.md",
     "1 - Notes/Life-Language-Mindset/00 - Mindset/01 - ORATIO AD PROSPERITATEM.md",
     "4 - Images/be991036-2bc4-4870-b370-f2e74e643a88.png",
-    "1 - Notes/Life-Language-Mindset/00 - Mindset/00 - The Seven Principles of Self-Mastery..md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/04 - Bean Scopes.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/03 - What is a Bean and how to create one ? ✽.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/02 - Constructor call ✽.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/03 - Two ways to create a thread ✽.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/08 - The Thread Class ✧.md",
@@ -194,11 +205,6 @@
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 01 (Java and Foundations)/00 - Java & Enterprise ✧.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/40 - Bean Life-cycle ✧.md",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - How a web application actually works.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/01 - Spring vs Spring Boot ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/00 - How OOP is related to the IoC ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/06 - What is a Jar and War.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/02 - Spring Container ✧.md",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/7 - Database design",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/9 - JavaFX",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/07 - Advanced Swing",
