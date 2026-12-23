@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8fa9d6f1545ae910",
+        "id": "574f383289223e9a",
         "type": "tabs",
         "children": [
           {
-            "id": "2b0ee0d5ef05baf4",
+            "id": "50d89059875d12db",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "05 - Spring Web Application Bean Request Flow"
+              "title": "New tab"
             }
           }
         ]
@@ -80,8 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 398.8341865539551,
-    "collapsed": true
+    "width": 398.8341865539551
   },
   "right": {
     "id": "318802b81bf4bc9f",
@@ -173,38 +168,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "2b0ee0d5ef05baf4",
+  "active": "50d89059875d12db",
   "lastOpenFiles": [
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/06 - Stateful and Stateless.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - What is a Jar and War.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/04 - Bean Scopes ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/03 - What is a Bean and how to create one ? ✽.md",
-    "1 - Notes/Life-Language-Mindset/00 - Mindset/00 - The Seven Principles of Self-Mastery..md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/06 - No BeanFactoryPostProcessor.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/05 - BeanFactoryPostProcessor (BFPP) ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/02 - Spring Container ✧.md",
-    "1 - Notes/Life-Language-Mindset/00 - Mindset/01 - ORATIO AD PROSPERITATEM.md",
-    "4 - Images/be991036-2bc4-4870-b370-f2e74e643a88.png",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/02 - Constructor call ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/03 - Two ways to create a thread ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/08 - The Thread Class ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/02 - Types of Threads (Kernel & Platform & Virtual) ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/01 - What is a Thread ? ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - A good start/00 - Why Threads exist.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - A good start",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - Basics/00 - What is a Process? ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/01 - Synchronization/00 - Race Conditions.md",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/04 - Data Types in PostgreSQL.md",
+    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/19 - Definitions (Alimighty)/01 - Why not to use Char.md",
+    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/19 - Definitions (Alimighty)/00 - Reason to use GENERATED ALWAYS.md",
+    "().md",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/03 - SQL and NoSQL Databases ✽.md",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/02 - What DBMS is ? ✽.md",
-    "4 - Images/87b98f0c-952a-43a5-88de-2a035f185ac5.png",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/01 - What is PostgreSQL ? ✽.md",
-    "4 - Images/ACID in PostgreSQL Comic Infographic.png",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/00 - What is SQL ? ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 01 (Java and Foundations)/00 - Java & Enterprise ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/40 - Bean Life-cycle ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - How a web application actually works.md",
+    "2 - Tags/Concepts/IntelliJ IDEA.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - BeanFactory.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/08 - Spring Container ✽.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/07 - @Scope, @RequestScope, @SessionScope.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/06 - Stateful and Stateless ✽.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow ✽.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/04 - Bean Scopes ✽.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - Singleton.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/00 - What is Git ? ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/01 - Git Configuration/00 - Configuration.md",
+    "1 - Notes/Computer & Programming /1 - Programming/9 - Networking/Pack 8 (Routing and Routing Protocols)/05 - Static Routing.md",
+    "1 - Notes/Computer & Programming /1 - Programming/9 - Networking/Pack 3 (History)/09 - TCP-IP invention.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/01 - Git Configuration/05 - Set and Unset.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/01 - Git Configuration/02 - Git Config , Sections and Keys.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/01 - Git Configuration/01 - Git Config.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/10 - Need for a VCS ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/09 - Monorepos.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/01 - Git Files.md",
+    "4 - Images/be991036-2bc4-4870-b370-f2e74e643a88.png",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - A good start",
+    "4 - Images/87b98f0c-952a-43a5-88de-2a035f185ac5.png",
+    "4 - Images/ACID in PostgreSQL Comic Infographic.png",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/7 - Database design",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/9 - JavaFX",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/8 - Java Swing/07 - Advanced Swing",

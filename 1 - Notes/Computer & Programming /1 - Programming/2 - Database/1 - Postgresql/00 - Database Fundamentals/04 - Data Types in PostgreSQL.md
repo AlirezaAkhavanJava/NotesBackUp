@@ -7,7 +7,7 @@ Let's go through what you'll actually use, one group at a time.
 
 ## Numeric types
 
-This covers counting, measuring, money — anything that's a number.
+This covers counting, measuring, money — **anything that's a number**.
 
 **Whole numbers:**
 
@@ -29,6 +29,8 @@ CREATE TABLE users (
 ```
 
 `GENERATED ALWAYS AS IDENTITY` is PostgreSQL counting for you — 1, 2, 3, and so on — so you never insert the id yourself. You might run into `serial` and `bigserial` in older material; same job, but `IDENTITY` is the one you should actually be writing now.
+
+[[00 - Reason to use GENERATED ALWAYS]]
 
 **Exact vs. approximate decimals** — this is the split that actually matters:
 
@@ -61,6 +63,7 @@ name         text,
 country_code varchar(2)
 ```
 
+[[01 - Why not to use Char]]
 ## Boolean
 
 ```sql

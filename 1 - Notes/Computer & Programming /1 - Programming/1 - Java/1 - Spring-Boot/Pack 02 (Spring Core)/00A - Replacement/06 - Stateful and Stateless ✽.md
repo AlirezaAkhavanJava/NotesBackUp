@@ -137,5 +137,45 @@ This is still a "stateful singleton" in spirit, but it's safe, because `AtomicIn
 
 So the mental model to walk away with: singleton beans are shared infrastructure — treat them like stateless tools. Anything that's genuinely "data that belongs to someone" needs its own home — a properly scoped bean, a session, or a database row — never a mutable field bolted onto a class that everyone shares.
 
+---
+
+
+Most of the beans we have are data carriers or, more accurately, service components. They don't store individual data themselves; they receive data, process it, and keep passing it between other components. That's the main reason Singleton works in roughly 95% of cases: most beans are stateless.
+
+Simply put, the variables stored inside an object's fields represent its state. An object is considered stateless when its behavior doesn't depend on retaining mutable, instance-specific data between method calls. It can still have fields, as long as they don't hold changing, request-specific state. For example, a service can have dependencies injected into its fields and still be stateless.
+
+Since these beans don't maintain individual state for each request or user, Spring can safely share a single instance across multiple threads and requests, provided the bean and its dependencies are thread-safe.
+
+``` java
+@Service
+@RequiredArgsContructor
+public class PaymentService {
+
+    private final PaymentRepository paymentRepository;
+    private final PaymentGateway paymentGateway;
+
+    public void processPayment(Long orderId) {
+        Order order = paymentRepository.findById(orderId)
+                .orElseThrow();
+
+        paymentGateway.charge(order.getTotal());
+    }
+}
+```
+
+This service:
+
+- Doesn't store individual customer information in its fields.
+    
+- Doesn't remember previous payment requests.
+    
+- Doesn't maintain request-specific state.
+    
+- Receives data, processes it, and delegates operations to other components.
+
+
+
+
+
 
 [[Spring Framework]]
