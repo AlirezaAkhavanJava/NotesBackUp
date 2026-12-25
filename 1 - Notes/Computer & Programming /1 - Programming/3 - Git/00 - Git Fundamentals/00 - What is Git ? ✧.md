@@ -3,7 +3,7 @@
 
 Git is a **distributed version control system (VCS)** — a tool that tracks changes to files over time, so you can see history, revert mistakes, work on parallel versions of a project, and merge changes back together.
 
-"**Distributed**" is the key word: every person who clones a repository gets the **entire history** on their own machine — not just the current files. There's no single central server required for it to function; everyone has a full, independent copy of the project's history.
+"**Distributed**" is the key word: every person who clones a repository gets the **entire history** on their own machine — not just the current files. There's no single central server required for it to function; everyone has a full, independent copy of the project's **history**.
 
 Git was created by **Linus Torvalds in 2005** to manage development of the Linux kernel.
 

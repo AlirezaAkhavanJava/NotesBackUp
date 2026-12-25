@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "574f383289223e9a",
+        "id": "f994bef416771048",
         "type": "tabs",
         "children": [
           {
-            "id": "50d89059875d12db",
+            "id": "5c660d97193013ac",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/00 - How OOP is related to the IoC ✽.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "00 - How OOP is related to the IoC ✽"
             }
           }
         ]
@@ -168,34 +175,34 @@
       "bases:Create new base": false
     }
   },
-  "active": "50d89059875d12db",
+  "active": "5c660d97193013ac",
   "lastOpenFiles": [
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/15 - BeanFactoryPostProcessor (BFPP) ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/14 - No BeanFactoryPostProcessor.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/54 - Where Bean Validation Belongs in a Layered Spring Boot App.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/53 - SpringApplication.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/52 - spring-context.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/51 - Spring Boot Starter Web Guide.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/50 - Spring Boot Starter Test Guide.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/49 - Spring Boot Starter.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/31 - Initialization Callbacks.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/32 - LazyInitializationException.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/30 - Bean Initialization.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/29 - After-Initialization Processing.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/28 - Where to Use Each Bean Scope.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/12 - Bean Definition Registration ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/11 - Annotations That Configure a BeanDefinition.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/10 - What is Bean Instantiation ? ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/09 - BeanDefinition ✧.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/08 - Spring Container ✽.md",
+    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - BeanFactory.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/01 - Git Files.md",
+    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/00 - What is Git ? ✧.md",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/04 - Data Types in PostgreSQL.md",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/19 - Definitions (Alimighty)/01 - Why not to use Char.md",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/19 - Definitions (Alimighty)/00 - Reason to use GENERATED ALWAYS.md",
     "().md",
     "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/03 - SQL and NoSQL Databases ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/02 - What DBMS is ? ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/01 - What is PostgreSQL ? ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/2 - Database/1 - Postgresql/00 - Database Fundamentals/00 - What is SQL ? ✽.md",
-    "2 - Tags/Concepts/IntelliJ IDEA.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - BeanFactory.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/08 - Spring Container ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/07 - @Scope, @RequestScope, @SessionScope.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/06 - Stateful and Stateless ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/05 - Spring Web Application Bean Request Flow ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/04 - Bean Scopes ✽.md",
-    "1 - Notes/Computer & Programming /1 - Programming/1 - Java/1 - Spring-Boot/Pack 02 (Spring Core)/00A - Replacement/07 - Singleton.md",
-    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/00 - What is Git ? ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/01 - Git Configuration/00 - Configuration.md",
-    "1 - Notes/Computer & Programming /1 - Programming/9 - Networking/Pack 8 (Routing and Routing Protocols)/05 - Static Routing.md",
-    "1 - Notes/Computer & Programming /1 - Programming/9 - Networking/Pack 3 (History)/09 - TCP-IP invention.md",
-    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/01 - Git Configuration/05 - Set and Unset.md",
-    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/01 - Git Configuration/02 - Git Config , Sections and Keys.md",
-    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/01 - Git Configuration/01 - Git Config.md",
-    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/10 - Need for a VCS ✧.md",
-    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/09 - Monorepos.md",
-    "1 - Notes/Computer & Programming /1 - Programming/3 - Git/00 - Git Fundamentals/01 - Git Files.md",
     "4 - Images/be991036-2bc4-4870-b370-f2e74e643a88.png",
     "1 - Notes/Computer & Programming /1 - Programming/1 - Java/2 - Java /Pack 08 (Threads)/00 - A good start",
     "4 - Images/87b98f0c-952a-43a5-88de-2a035f185ac5.png",
